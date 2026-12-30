@@ -1783,6 +1783,17 @@ body:not(.dark) #main>.card,body.dark #main>.card,
 body:not(.dark) #main>.rw-back,body.dark #main>.rw-back,
 body:not(.dark) #main>.sub-h,body.dark #main>.sub-h{margin-left:-2px!important;margin-right:-2px!important;box-sizing:border-box!important}
 }
+
+/* v42: bug tombol slip menyusut (screenshot Yub 17:08). Penyebab: flex lama
+   Edit/PDF flex-basis 0 sedangkan JPG/Cetak 40%, jadi Edit/PDF cuma dapat
+   sisa lebar dan teksnya bertumpuk. Grid 2 kolom sama lebar, urutan tetap
+   Edit rincian | Slip Gaji PDF, Simpan JPG | Cetak, teks satu baris. */
+body:not(.dark) .pay-actions,body.dark .pay-actions{display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;gap:10px!important;flex-wrap:nowrap!important}
+body:not(.dark) .pay-actions button,body.dark .pay-actions button{width:100%!important;min-width:0!important;flex:none!important;white-space:nowrap!important;justify-content:center!important}
+body:not(.dark) .pay-actions button:nth-child(4),body.dark .pay-actions button:nth-child(4){order:1!important}
+body:not(.dark) .pay-actions button:nth-child(1),body.dark .pay-actions button:nth-child(1){order:2!important;grid-column:auto!important}
+body:not(.dark) .pay-actions button:nth-child(2),body.dark .pay-actions button:nth-child(2){order:3!important;flex-basis:auto!important}
+body:not(.dark) .pay-actions button:nth-child(3),body.dark .pay-actions button:nth-child(3){order:4!important;flex-basis:auto!important}
 </style></head><body><script>(function(){function box(m){try{var d=document.getElementById('otdiag');if(!d){d=document.createElement('div');d.id='otdiag';d.style.cssText='position:fixed;left:0;right:0;top:0;z-index:99999;background:#b91c1c;color:#fff;padding:10px 14px;font:13px/1.4 monospace;white-space:pre-wrap';(document.body||document.documentElement).appendChild(d)}d.textContent+=m+'\n'}catch(x){}}window.__otbox=box;window.addEventListener('error',function(e){box('ERROR[10d]: '+e.message+(e.lineno?' [baris '+e.lineno+':'+e.colno+']':'')+(e.filename?' '+String(e.filename).slice(-40):''))});window.addEventListener('unhandledrejection',function(e){box('REJECT: '+(e.reason&&e.reason.message||e.reason))})})()</script>
 
 <div id="login"><div class="lg-hero"><i class="lg-b b1"></i><i class="lg-b b2"></i><i class="lg-b b3"></i><i class="lg-dots"></i>
