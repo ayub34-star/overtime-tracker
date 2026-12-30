@@ -1540,6 +1540,33 @@ body:not(.dark) .profile-stat,body.dark .profile-stat{background:rgba(255,255,25
 body:not(.dark) .profile-stat span,body.dark .profile-stat span{color:rgba(255,255,255,.92)!important}
 body:not(.dark) .profile-stat b,body.dark .profile-stat b{color:#fff!important}
 .adm-pill{background:rgba(255,255,255,.24)!important;color:#fff!important;font-weight:800!important}
+
+/* v33: coretan Yub 30 Des 15:05 — kalender tanpa titik, Tutup Buku putih, riwayat garis lebar */
+/* 1 kalender: cukup lingkaran, titik dihilangkan; legenda jadi lingkaran */
+.cal2 .d i{display:none!important}
+body:not(.dark) .cal-leg i,body.dark .cal-leg i{width:14px!important;height:14px!important;vertical-align:-2px;margin-right:6px}
+body:not(.dark) .cal-leg i{background:#FFE3CC!important}
+body:not(.dark) .cal-leg .no{background:#fff!important;border:1.5px solid #E7EAF2}
+body.dark .cal-leg i{background:#3A2617!important}
+body.dark .cal-leg .no{background:transparent!important;border:1.5px solid #3A4157}
+/* 2 Tutup Buku: background putih (gelap di tema malam), ikon saja tanpa kotak */
+body:not(.dark) .ot2-tb{background:#fff!important;border:0!important;box-shadow:0 6px 16px rgba(180,83,9,.07)!important}
+body.dark .ot2-tb{background:#1A1D29!important;border:0!important;box-shadow:0 6px 16px rgba(0,0,0,.35)!important}
+.ot2-tb .tb-ic{width:auto!important;height:auto!important;background:transparent!important;box-shadow:none!important;border-radius:0!important;color:#F8570A!important}
+.ot2-tb .tb-ic svg{width:24px!important;height:24px!important;color:#F8570A!important}
+.tb-badge small{color:#000!important;opacity:1!important}
+body:not(.dark) .ot2-tb .tbrow small{color:#111!important}
+body.dark .ot2-tb .tbrow small{color:#F2F4FA!important}
+.ot2-tb .tbrow small b{margin-left:8px}
+body:not(.dark) .ot2-tb .ot2-note{background:#FFF7EF!important}
+body.dark .ot2-tb .ot2-note{background:rgba(255,255,255,.06)!important}
+/* 3 Riwayat Lembur: garis pemisah dilebarkan mendekati tepi kartu, font tetap di tempat */
+.ot2-rec .ot2-tw{margin:0 -10px!important}
+.ot2t td:first-child{padding-left:12px!important}
+.ot2t td:last-child{padding-right:12px!important}
+/* 4 Lihat Semua hitam (putih di tema malam) */
+body:not(.dark) .ot2-rec .lnk{color:#111!important;font-weight:700!important}
+body.dark .ot2-rec .lnk{color:#fff!important;font-weight:700!important}
 </style></head><body><script>(function(){function box(m){try{var d=document.getElementById('otdiag');if(!d){d=document.createElement('div');d.id='otdiag';d.style.cssText='position:fixed;left:0;right:0;top:0;z-index:99999;background:#b91c1c;color:#fff;padding:10px 14px;font:13px/1.4 monospace;white-space:pre-wrap';(document.body||document.documentElement).appendChild(d)}d.textContent+=m+'\n'}catch(x){}}window.__otbox=box;window.addEventListener('error',function(e){box('ERROR[10d]: '+e.message+(e.lineno?' [baris '+e.lineno+':'+e.colno+']':'')+(e.filename?' '+String(e.filename).slice(-40):''))});window.addEventListener('unhandledrejection',function(e){box('REJECT: '+(e.reason&&e.reason.message||e.reason))})})()</script>
 
 <div id="login"><div class="lg-hero"><i class="lg-b b1"></i><i class="lg-b b2"></i><i class="lg-b b3"></i><i class="lg-dots"></i>
