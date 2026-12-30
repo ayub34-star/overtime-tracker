@@ -1731,6 +1731,58 @@ body:not(.dark) .dh2-sheet,body.dark .dh2-sheet{padding-left:5px!important;paddi
 body:not(.dark) .kom-btn,body.dark .kom-btn{width:calc(100% - 10px)!important;margin-left:5px!important;margin-right:5px!important}
 body:not(.dark) .ot2-grid,body.dark .ot2-grid{padding-left:5px!important;padding-right:5px!important}
 }
+
+/* v41: lebar aman semua HP (iPhone teman Yub terpotong, 30 Des 16:56).
+   Penyebab overflow: header memakai width:100vw + left:calc(50% - 50vw) dan
+   margin kompensasi negatif besar (-11px) dengan tepi hanya 5px dari layar;
+   di Safari iOS 100vw/geser itu bisa melewati lebar layout sehingga kanan terpotong.
+   Perbaikan: header tanpa 100vw (lebar mengikuti induk full-bleed), margin akhir
+   SEMUA menu 14px dari tepi, atas sampai bawah sejajar tepi yang sama:
+   kartu oranye/sheet/grid margin-padding 14px, konten di bawah hero di dalam
+   #main (padding 16px) kompensasi cukup -2px = 14px dari tepi. */
+@media(max-width:899px){
+html,body{overflow-x:clip!important;max-width:100%!important}
+body{width:100%!important}
+#main{width:100%!important;max-width:100%!important;box-sizing:border-box!important;overflow-x:clip!important}
+#main>.dh2,#main>.ot2{margin-left:-16px!important;margin-right:-16px!important;width:auto!important;max-width:none!important;box-sizing:border-box!important}
+#main>.dh2>.dh2-hero>.hd23,#main>.ot2>.hd23,#main>.hd23{width:auto!important;max-width:none!important;left:auto!important;padding-left:14px!important;padding-right:14px!important;box-sizing:border-box!important}
+#main>.dh2>.dh2-hero>.hd23,#main>.ot2>.hd23{margin-left:0!important;margin-right:0!important}
+#main>.hd23{margin-left:-16px!important;margin-right:-16px!important}
+body:not(.dark) .dh2-card-or,body.dark .dh2-card-or{margin-left:14px!important;margin-right:14px!important;box-sizing:border-box!important}
+body:not(.dark) .dh2-sheet,body.dark .dh2-sheet{padding-left:14px!important;padding-right:14px!important;box-sizing:border-box!important}
+body:not(.dark) .ot2-grid,body.dark .ot2-grid{padding-left:14px!important;padding-right:14px!important;box-sizing:border-box!important}
+body:not(.dark) .kom-btn,body.dark .kom-btn{width:calc(100% - 28px)!important;margin-left:14px!important;margin-right:14px!important;box-sizing:border-box!important}
+body:not(.dark) .sl2-sel,body.dark .sl2-sel,
+body:not(.dark) #slipOut,body.dark #slipOut,
+body:not(.dark) .pay-actions,body.dark .pay-actions,
+body:not(.dark) .slip-hist,body.dark .slip-hist,
+body:not(.dark) .kom-chips,body.dark .kom-chips,
+body:not(.dark) .kom-hist,body.dark .kom-hist,
+body:not(.dark) .claim-summary,body.dark .claim-summary,
+body:not(.dark) .kp-stats,body.dark .kp-stats,
+body:not(.dark) .profile-exec,body.dark .profile-exec,
+body:not(.dark) .setting-section-title,body.dark .setting-section-title,
+body:not(.dark) .user-menu,body.dark .user-menu{margin-left:-2px!important;margin-right:-2px!important;width:auto!important;max-width:none!important;box-sizing:border-box!important}
+body:not(.dark) .card:has(.kmi),body.dark .card:has(.kmi){margin-left:-2px!important;margin-right:-2px!important;padding-left:0!important;padding-right:0!important;width:auto!important;max-width:none!important;box-sizing:border-box!important}
+body:not(.dark) .logout-wide,body.dark .logout-wide{margin-left:-2px!important;margin-right:-2px!important;width:calc(100% + 4px)!important;max-width:none!important;box-sizing:border-box!important}
+/* cegah isi sempit memaksa lebar melebihi layar kecil */
+.dh2-sum .g{grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important}
+.cal2{grid-template-columns:repeat(7,minmax(0,1fr))!important}
+.claim-summary{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+.claim-stat{min-width:0!important;padding-left:8px!important;padding-right:8px!important}
+.claim-stat b{font-size:clamp(13px,4vw,18px)!important;overflow-wrap:anywhere!important}
+.kp-stat{min-width:0!important}
+.kp-stat b{white-space:normal!important;overflow-wrap:anywhere!important}
+.pay-actions button{min-width:0!important;padding-left:6px!important;padding-right:6px!important}
+.dh2-act button{min-width:0!important}
+.profile-main,.user-item,.slip-hist .row{min-width:0!important}
+.profile-main h2{overflow-wrap:anywhere!important}
+#nav{left:14px!important;right:14px!important;width:auto!important;max-width:none!important;box-sizing:border-box!important}
+#nav button{min-width:0!important}
+body:not(.dark) #main>.card,body.dark #main>.card,
+body:not(.dark) #main>.rw-back,body.dark #main>.rw-back,
+body:not(.dark) #main>.sub-h,body.dark #main>.sub-h{margin-left:-2px!important;margin-right:-2px!important;box-sizing:border-box!important}
+}
 </style></head><body><script>(function(){function box(m){try{var d=document.getElementById('otdiag');if(!d){d=document.createElement('div');d.id='otdiag';d.style.cssText='position:fixed;left:0;right:0;top:0;z-index:99999;background:#b91c1c;color:#fff;padding:10px 14px;font:13px/1.4 monospace;white-space:pre-wrap';(document.body||document.documentElement).appendChild(d)}d.textContent+=m+'\n'}catch(x){}}window.__otbox=box;window.addEventListener('error',function(e){box('ERROR[10d]: '+e.message+(e.lineno?' [baris '+e.lineno+':'+e.colno+']':'')+(e.filename?' '+String(e.filename).slice(-40):''))});window.addEventListener('unhandledrejection',function(e){box('REJECT: '+(e.reason&&e.reason.message||e.reason))})})()</script>
 
 <div id="login"><div class="lg-hero"><i class="lg-b b1"></i><i class="lg-b b2"></i><i class="lg-b b3"></i><i class="lg-dots"></i>
