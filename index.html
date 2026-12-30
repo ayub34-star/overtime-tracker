@@ -1675,6 +1675,31 @@ body:not(.dark) #slipOut .pay-ticket,body.dark #slipOut .pay-ticket{padding-left
 .kom-hist{padding-left:14px!important;padding-right:14px!important}
 body:not(.dark) .profile-cover,body.dark .profile-cover{padding-left:16px!important;padding-right:16px!important}
 }
+
+/* v38: coretan Yub 30 Des 15:56 — Riwayat tanpa garis kotak dalam, statistik profil center, semua menu margin 5px */
+/* 1 Riwayat Lembur: hilangkan semua garis/border kotak dalam, baris langsung di kartu putih */
+body:not(.dark) .ot2-rec .ot2-tw,body.dark .ot2-rec .ot2-tw{border:0!important;outline:0!important}
+.ot2-rec .ot2t,.ot2-rec .ot2t thead,.ot2-rec .ot2t tbody,.ot2-rec .ot2t tr,.ot2-rec .ot2t th,.ot2-rec .ot2t td{border:0!important;outline:0!important;box-shadow:none!important;background:transparent!important}
+/* 2 Profil Pengaturan: statistik dua kolom rata tengah, angka putih semua */
+body:not(.dark) .profile-stat,body.dark .profile-stat{text-align:center!important;padding:2px 10px!important}
+body:not(.dark) .profile-stat:nth-child(2),body.dark .profile-stat:nth-child(2){padding-left:10px!important;padding-right:10px!important}
+.profile-stat .sic{display:flex!important;justify-content:center!important;margin:0 auto 7px!important}
+.profile-stat span,.profile-stat b{display:block!important;text-align:center!important;margin-left:auto!important;margin-right:auto!important}
+body:not(.dark) .profile-stat:nth-child(2) b,body.dark .profile-stat:nth-child(2) b{color:#fff!important}
+@media(max-width:899px){
+/* 3 Semua menu margin samping 5px dari tepi */
+.hd23,.ot2 .hd23{padding-left:10px!important;padding-right:10px!important}
+.ot2-grid{padding:0 5px!important}
+body:not(.dark) .dh2-card-or,body.dark .dh2-card-or{margin-left:5px!important;margin-right:5px!important}
+body:not(.dark) .dh2-sheet,body.dark .dh2-sheet{padding:0 5px 8px!important}
+body:not(.dark) .kom-btn,body.dark .kom-btn{width:calc(100% - 10px)!important;margin-left:5px!important;margin-right:5px!important}
+/* Konten di luar hero ada di dalam #main (padding 16px): kompensasi -11px = 5px dari tepi.
+   Mencakup Perincian Slip Gaji (#slipOut), tombol slip, riwayat slip, profil Pengaturan, menu pengaturan. */
+.sl2-sel,#slipOut,.pay-actions,.slip-hist,.kom-chips,.kom-hist,.profile-exec,.setting-section-title,.user-menu{margin-left:-11px!important;margin-right:-11px!important}
+.claim-summary,.kp-stats{margin-left:-11px!important;margin-right:-11px!important}
+body:not(.dark) .card:has(.kmi),body.dark .card:has(.kmi){margin-left:-11px!important;margin-right:-11px!important}
+body:not(.dark) .logout-wide,body.dark .logout-wide{margin-left:-11px!important;margin-right:-11px!important;width:calc(100% + 22px)!important}
+}
 </style></head><body><script>(function(){function box(m){try{var d=document.getElementById('otdiag');if(!d){d=document.createElement('div');d.id='otdiag';d.style.cssText='position:fixed;left:0;right:0;top:0;z-index:99999;background:#b91c1c;color:#fff;padding:10px 14px;font:13px/1.4 monospace;white-space:pre-wrap';(document.body||document.documentElement).appendChild(d)}d.textContent+=m+'\n'}catch(x){}}window.__otbox=box;window.addEventListener('error',function(e){box('ERROR[10d]: '+e.message+(e.lineno?' [baris '+e.lineno+':'+e.colno+']':'')+(e.filename?' '+String(e.filename).slice(-40):''))});window.addEventListener('unhandledrejection',function(e){box('REJECT: '+(e.reason&&e.reason.message||e.reason))})})()</script>
 
 <div id="login"><div class="lg-hero"><i class="lg-b b1"></i><i class="lg-b b2"></i><i class="lg-b b3"></i><i class="lg-dots"></i>
