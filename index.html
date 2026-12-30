@@ -1567,6 +1567,43 @@ body.dark .ot2-tb .ot2-note{background:rgba(255,255,255,.06)!important}
 /* 4 Lihat Semua hitam (putih di tema malam) */
 body:not(.dark) .ot2-rec .lnk{color:#111!important;font-weight:700!important}
 body.dark .ot2-rec .lnk{color:#fff!important;font-weight:700!important}
+
+/* v34: coretan Yub 30 Des 15:17 — Perincian & Riwayat Slip tanpa kotak dalam kotak, urutan bulan kronologis */
+/* 1 Perincian: satu kartu saja, shell luar transparan tanpa padding/bayangan */
+body:not(.dark) #slipOut .pay-shell,body.dark #slipOut .pay-shell{background:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important;padding:0!important;margin:0 auto!important;width:100%!important}
+body:not(.dark) #slipOut .pay-ticket{background:#fff!important;color:#1b2233!important;border:0!important;border-radius:18px!important;box-shadow:0 6px 16px rgba(180,83,9,.07)!important;padding:18px 16px 16px!important}
+body.dark #slipOut .pay-ticket{background:#1A1D29!important;color:#F2F4FA!important;border:0!important;border-radius:18px!important;box-shadow:0 6px 16px rgba(0,0,0,.35)!important;padding:18px 16px 16px!important}
+#slipOut .pay-section{padding:0!important;background:transparent!important;border:0!important;box-shadow:none!important}
+/* header tidak dobel: "Perincian" hitam tebal biasa, "Penerimaan" hijau kecil di bawahnya */
+#slipOut .pay-section-title{border:0!important;padding:0!important;margin:0 0 4px!important}
+body:not(.dark) #slipOut .pay-section:first-of-type .pay-section-title h3,body:not(.dark) #slipOut .pay-section-title h3{color:#1b2233!important;font-size:16.5px!important;font-weight:800!important;text-transform:none!important;letter-spacing:0!important;margin:0!important}
+body.dark #slipOut .pay-section:first-of-type .pay-section-title h3,body.dark #slipOut .pay-section-title h3{color:#F2F4FA!important;font-size:16.5px!important;font-weight:800!important;text-transform:none!important;letter-spacing:0!important;margin:0!important}
+#slipOut .pay-sec-lbl{font-size:13.5px!important;font-weight:700!important}
+/* 2 Riwayat Slip: wadah transparan, judul di luar, tiap slip kartu langsung */
+body:not(.dark) .slip-hist,body.dark .slip-hist{background:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important;padding:0!important;margin:20px 11px 0!important}
+.slip-hist h3{margin:0 2px 10px!important;font-size:16px!important;font-weight:800!important}
+body:not(.dark) .slip-hist h3{color:#1b2233!important}
+body.dark .slip-hist h3{color:#F2F4FA!important}
+.slip-hist .row{display:flex!important;flex-wrap:nowrap!important;align-items:center!important;gap:12px!important;width:100%!important;border:0!important;border-radius:16px!important;padding:13px 14px!important;margin:0 0 10px!important;text-align:left!important;cursor:pointer}
+body:not(.dark) .slip-hist .row{background:#fff!important;box-shadow:0 6px 16px rgba(180,83,9,.07)!important}
+body.dark .slip-hist .row{background:#1A1D29!important;box-shadow:0 6px 16px rgba(0,0,0,.35)!important}
+.slip-hist .row>*{flex:none!important;min-width:0!important}
+.slip-hist .row>span:nth-child(2){flex:1 1 auto!important;min-width:0!important}
+.slip-hist .ic{width:42px!important;height:42px!important;border-radius:12px!important;display:grid!important;place-items:center!important;flex:none!important}
+body:not(.dark) .slip-hist .ic{background:#FFF1E6!important;color:#F8570A!important}
+body.dark .slip-hist .ic{background:#2A1B10!important;color:#FB923C!important}
+.slip-hist .row b{display:block!important;font-size:14.5px!important;white-space:nowrap!important;overflow:hidden!important;text-overflow:ellipsis!important}
+body:not(.dark) .slip-hist .row b{color:#1b2233!important}
+body.dark .slip-hist .row b{color:#F2F4FA!important}
+.slip-hist .row small{display:block!important;font-size:12px!important;margin-top:2px!important;white-space:nowrap!important}
+body:not(.dark) .slip-hist .row small{color:#8a93a8!important}
+body.dark .slip-hist .row small{color:#8B93A7!important}
+.slip-hist .amt{margin-left:auto!important;white-space:nowrap!important;font-weight:800!important;font-size:14.5px!important}
+body:not(.dark) .slip-hist .amt{color:#1b2233!important}
+body.dark .slip-hist .amt{color:#F2F4FA!important}
+.slip-hist .chev{flex:none!important;font-size:18px!important;line-height:1!important}
+body:not(.dark) .slip-hist .chev{color:#8a93a8!important}
+body.dark .slip-hist .chev{color:#8B93A7!important}
 </style></head><body><script>(function(){function box(m){try{var d=document.getElementById('otdiag');if(!d){d=document.createElement('div');d.id='otdiag';d.style.cssText='position:fixed;left:0;right:0;top:0;z-index:99999;background:#b91c1c;color:#fff;padding:10px 14px;font:13px/1.4 monospace;white-space:pre-wrap';(document.body||document.documentElement).appendChild(d)}d.textContent+=m+'\n'}catch(x){}}window.__otbox=box;window.addEventListener('error',function(e){box('ERROR[10d]: '+e.message+(e.lineno?' [baris '+e.lineno+':'+e.colno+']':'')+(e.filename?' '+String(e.filename).slice(-40):''))});window.addEventListener('unhandledrejection',function(e){box('REJECT: '+(e.reason&&e.reason.message||e.reason))})})()</script>
 
 <div id="login"><div class="lg-hero"><i class="lg-b b1"></i><i class="lg-b b2"></i><i class="lg-b b3"></i><i class="lg-dots"></i>
@@ -1922,7 +1959,7 @@ function vSlip(){const s=slipOf(F.m,F.y).s,c=slipCalc(F.m,F.y),inp=(k,l)=>`<div>
  <div class="section-head"><div><h2 style="margin:4px 0 0;font-size:20px">Rincian penghasilan</h2></div><div class="row"><select aria-label="Bulan" onchange="F.m=+this.value;render()">${optM(F.m)}</select><select aria-label="Tahun" onchange="F.y=+this.value;render()">${optY(F.y)}</select></div></div><div id="slipOut">${slipTable(c)}</div>
  <button class="pay-complaint" onclick="go('kom');setTimeout(()=>openFloat('komFloat'),0)"><span>${SV(P_.chat,22)}</span><span style="flex:1"><b>Ada selisih jam atau gaji?</b><small>Ajukan komplain dan verifikasi data lembur</small></span>${SV(P_.chr,18)}</button>
  <div class="pay-actions"><button class="primary-pdf" onclick="openSlipPdf()">${SV('<path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/>',18)} Slip Gaji PDF</button><button class="sec" onclick="saveJpg()">Simpan JPG</button><button class="sec" onclick="window.print()">Cetak</button><button class="sec" onclick="openFloat('slipFloat')">✎ Edit rincian</button></div>
- <div class="slip-hist"><h3>Riwayat Slip Gaji</h3>${Object.keys(D.slip||{}).sort().reverse().slice(0,6).map(k=>{const p=k.split('-'),yy=+p[0],mm=+p[1];if(!BLN[mm-1])return '';const cc=slipCalc(mm,yy);return `<button class="row" onclick="F.y=${yy};F.m=${mm};render()"><span class="ic">${SV(P_.doc,19)}</span><span><b>${BLN[mm-1]} ${yy}</b><small>Slip gaji periode ini</small></span><span class="amt">${rp(cc.net)}</span><span class="chev">›</span></button>`}).join('')||'<small style="color:#8a93a8">Belum ada riwayat slip.</small>'}</div>
+ <div class="slip-hist"><h3>Riwayat Slip Gaji</h3>${Object.keys(D.slip||{}).sort((a,b)=>{const x=a.split('-'),y=b.split('-');return (+y[0]*100+ +y[1])-(+x[0]*100+ +x[1])}).slice(0,6).map(k=>{const p=k.split('-'),yy=+p[0],mm=+p[1];if(!BLN[mm-1])return '';const cc=slipCalc(mm,yy);return `<button class="row" onclick="F.y=${yy};F.m=${mm};render()"><span class="ic">${SV(P_.doc,19)}</span><span><b>${BLN[mm-1]} ${yy}</b><small>Slip gaji periode ini</small></span><span class="amt">${rp(cc.net)}</span><span class="chev">›</span></button>`}).join('')||'<small style="color:#8a93a8">Belum ada riwayat slip.</small>'}</div>
  <div style="display:none"><img id="jpgImg" alt="Pratinjau slip"></div>
  <div id="slipPdf" class="float-modal hide" role="dialog" aria-modal="true" aria-labelledby="slipPdfTitle" onclick="if(event.target===this)closeFloat('slipPdf')"><div class="float-panel wide"><div class="float-head"><div class="float-title"><div class="float-title-icon">${SV(P_.doc,23)}</div><div><span class="float-kicker">Dokumen resmi</span><h2 id="slipPdfTitle">Pratinjau PDF Slip Gaji</h2><p>Slip_Gaji_${BLN[F.m-1]}_${F.y}.pdf</p></div></div><button class="float-close" onclick="closeFloat('slipPdf')" aria-label="Tutup">${SV('<path d="M18 6L6 18M6 6l12 12"/>',20)}</button></div><div class="float-body"><div id="slipPdfDoc" class="pdf-preview">${slipPdfMarkup(c)}</div><div class="float-actions"><button class="sec" onclick="closeFloat('slipPdf')">Batal</button><button onclick="downloadSlipPdf()">${SV('<path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/>',17)} Konfirmasi unduh</button></div></div></div></div>
  <div id="slipFloat" class="float-modal hide" role="dialog" aria-modal="true" aria-labelledby="slipFloatTitle" onclick="if(event.target===this)closeFloat('slipFloat')"><div class="float-panel wide"><div class="float-head"><div class="float-title"><div class="float-title-icon">${SV(P_.doc,23)}</div><div><span class="float-kicker">Rincian bulanan</span><h2 id="slipFloatTitle">Atur slip gaji</h2><p>${BLN[F.m-1]} ${F.y}</p></div></div><button class="float-close" aria-label="Tutup" onclick="closeFloat('slipFloat')">${SV('<path d="M18 6L6 18M6 6l12 12"/>',20)}</button></div>
