@@ -1700,6 +1700,10 @@ body:not(.dark) .kom-btn,body.dark .kom-btn{width:calc(100% - 10px)!important;ma
 body:not(.dark) .card:has(.kmi),body.dark .card:has(.kmi){margin-left:-11px!important;margin-right:-11px!important}
 body:not(.dark) .logout-wide,body.dark .logout-wide{margin-left:-11px!important;margin-right:-11px!important;width:calc(100% + 22px)!important}
 }
+/* v39: garis kotak Riwayat Lembur dihapus tuntas — penyebabnya wrapTables membungkus tabel .ot2t dengan div.tw berborder */
+.ot2-rec .tw{border:0!important;outline:0!important;box-shadow:none!important;background:transparent!important;border-radius:0!important;overflow:visible!important}
+body:not(.dark) .ot2-rec .tw,body.dark .ot2-rec .tw{border:0!important;outline:0!important;box-shadow:none!important;background:transparent!important}
+.ot2-rec .ot2t{border:0!important;outline:0!important;box-shadow:none!important;border-collapse:collapse!important}
 </style></head><body><script>(function(){function box(m){try{var d=document.getElementById('otdiag');if(!d){d=document.createElement('div');d.id='otdiag';d.style.cssText='position:fixed;left:0;right:0;top:0;z-index:99999;background:#b91c1c;color:#fff;padding:10px 14px;font:13px/1.4 monospace;white-space:pre-wrap';(document.body||document.documentElement).appendChild(d)}d.textContent+=m+'\n'}catch(x){}}window.__otbox=box;window.addEventListener('error',function(e){box('ERROR[10d]: '+e.message+(e.lineno?' [baris '+e.lineno+':'+e.colno+']':'')+(e.filename?' '+String(e.filename).slice(-40):''))});window.addEventListener('unhandledrejection',function(e){box('REJECT: '+(e.reason&&e.reason.message||e.reason))})})()</script>
 
 <div id="login"><div class="lg-hero"><i class="lg-b b1"></i><i class="lg-b b2"></i><i class="lg-b b3"></i><i class="lg-dots"></i>
@@ -1917,7 +1921,7 @@ SUBS.telegram=['📨','Bot Telegram','Tanya jawab &amp; catat lembur lewat chat'
 const ADM_SUBS=['users','reset','login','inbox'];
 IC.user=SV('<circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/>',18);
 function setSub(k){US=k||'';render();window.scrollTo(0,0)}
-function wrapTables(){document.querySelectorAll('#main table').forEach(t=>{const p=t.parentElement;if(p.classList.contains('tw')||p.style.overflow==='auto')return;const w=document.createElement('div');w.className='tw';p.insertBefore(w,t);w.appendChild(t)})}
+function wrapTables(){document.querySelectorAll('#main table').forEach(t=>{const p=t.parentElement;if(t.classList.contains('ot2t')||p.classList.contains('tw')||p.classList.contains('ot2-tw')||p.style.overflow==='auto')return;const w=document.createElement('div');w.className='tw';p.insertBefore(w,t);w.appendChild(t)})}
 function subItem(k,extra){const m=SUBS[k];return`<button class="user-item" onclick="setSub('${k}')"><span class="ui-icon" style="background:${m[3]};color:${m[4]}">${m[0]}</span><span class="ui-copy"><b>${m[1]}</b><small>${m[2]}</small></span>${extra||''}<span class="chev">›</span></button>`}
 function vUser(){if(ADM_SUBS.indexOf(US)>=0&&!D.admin)US='';if(US==='telegram'&&!(D.me&&D.me.tgOk))US='';if(US&&SUBS[US])return vSub();
  const me=D.me||{username:'',nama:$('#who').textContent||'Pengguna'},dark=document.body.classList.contains('dark'),t=otTot(F.m,F.y),days=new Set(otP(F.m,F.y).map(o=>o.tanggal)).size,nm=me.nama||me.username||'Pengguna',initial=nm.trim().split(/\s+/).map(x=>x[0]).join('').slice(0,2).toUpperCase();
