@@ -906,7 +906,7 @@ body.dark .user-item b{color:#fff}body.dark .user-item small{color:#B8C2DA}
 /* v18: hero melayang, tidak menempel ke layar atas */
 @media(max-width:899px){
  .dh2{margin-top:0!important}
- .dh2-hero{margin:12px 12px 0!important;border-radius:32px!important}
+ .dh2-hero{margin:0!important;border-radius:0!important}
  .sl2 .dh2-hero{border-radius:32px!important}
  .sl2.dh2{margin-bottom:10px}
 }
@@ -1001,6 +1001,15 @@ body:not(.dark) .kom-btn{width:calc(100% - 32px);margin:0 16px}
 .ot2 .hd23{margin:0 -16px 16px!important}
 #main>.hd23{margin:0 -16px 16px!important}
 #main>.rw-back{margin-top:14px}
+}
+
+/* v26: header Dashboard/Slip/Komplain full-bleed mutlak (30 Des 2026).
+   Lebar viewport penuh, tidak tergantung padding/margin induk mana pun. */
+@media(max-width:899px){
+#main{padding-top:0!important}
+#main>.dh2{margin:0 -16px!important;padding:0!important;width:auto!important;max-width:none!important}
+#main>.dh2>.dh2-hero{margin:0!important;padding:0!important;width:100%!important;max-width:none!important;border:0!important;border-radius:0!important;overflow:visible!important}
+#main>.dh2>.dh2-hero>.hd23{margin:0 0 16px!important;width:100vw!important;max-width:100vw!important;position:relative!important;left:calc(50% - 50vw)!important;border:0!important;border-radius:0 0 28px 28px!important;box-sizing:border-box!important}
 }
 </style></head><body><script>(function(){function box(m){try{var d=document.getElementById('otdiag');if(!d){d=document.createElement('div');d.id='otdiag';d.style.cssText='position:fixed;left:0;right:0;top:0;z-index:99999;background:#b91c1c;color:#fff;padding:10px 14px;font:13px/1.4 monospace;white-space:pre-wrap';(document.body||document.documentElement).appendChild(d)}d.textContent+=m+'\n'}catch(x){}}window.__otbox=box;window.addEventListener('error',function(e){box('ERROR[10d]: '+e.message+(e.lineno?' [baris '+e.lineno+':'+e.colno+']':'')+(e.filename?' '+String(e.filename).slice(-40):''))});window.addEventListener('unhandledrejection',function(e){box('REJECT: '+(e.reason&&e.reason.message||e.reason))})})()</script>
 
