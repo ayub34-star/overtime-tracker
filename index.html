@@ -987,6 +987,21 @@ body:not(.dark) .dh2-card-or{margin:0 16px}
 body:not(.dark) .kom-btn{width:calc(100% - 32px);margin:0 16px}
 .ot2{padding-top:0}
 .ot2 .hd23{margin:0 -16px 16px}
+
+/* v25: header BENAR-BENAR full-bleed (keluhan Yub 30 Des 2026 sore).
+   Penyebab celah v24: .dh2-hero margin:12px!important (v18) tidak dinolkan,
+   .hd23 max-width:100% menahan lebar saat margin negatif, #main padding-top:14px. */
+.hd23{max-width:none!important;border:0!important;border-radius:0 0 28px 28px!important}
+@media(max-width:899px){
+#main{padding-top:0!important}
+.dh2{margin-top:0!important;margin-left:-16px!important;margin-right:-16px!important}
+.dh2-hero{margin:0!important;border-radius:0!important}
+.dh2 .hd23,.sl2 .hd23{margin:0 0 16px!important}
+.ot2{margin-top:0!important;margin-left:-16px!important;margin-right:-16px!important;padding-top:0!important}
+.ot2 .hd23{margin:0 -16px 16px!important}
+#main>.hd23{margin:0 -16px 16px!important}
+#main>.rw-back{margin-top:14px}
+}
 </style></head><body><script>(function(){function box(m){try{var d=document.getElementById('otdiag');if(!d){d=document.createElement('div');d.id='otdiag';d.style.cssText='position:fixed;left:0;right:0;top:0;z-index:99999;background:#b91c1c;color:#fff;padding:10px 14px;font:13px/1.4 monospace;white-space:pre-wrap';(document.body||document.documentElement).appendChild(d)}d.textContent+=m+'\n'}catch(x){}}window.__otbox=box;window.addEventListener('error',function(e){box('ERROR[10d]: '+e.message+(e.lineno?' [baris '+e.lineno+':'+e.colno+']':'')+(e.filename?' '+String(e.filename).slice(-40):''))});window.addEventListener('unhandledrejection',function(e){box('REJECT: '+(e.reason&&e.reason.message||e.reason))})})()</script>
 
 <div id="login"><div class="lg-hero"><i class="lg-b b1"></i><i class="lg-b b2"></i><i class="lg-b b3"></i><i class="lg-dots"></i>
