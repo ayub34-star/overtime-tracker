@@ -1794,6 +1794,43 @@ body:not(.dark) .pay-actions button:nth-child(4),body.dark .pay-actions button:n
 body:not(.dark) .pay-actions button:nth-child(1),body.dark .pay-actions button:nth-child(1){order:2!important;grid-column:auto!important}
 body:not(.dark) .pay-actions button:nth-child(2),body.dark .pay-actions button:nth-child(2){order:3!important;flex-basis:auto!important}
 body:not(.dark) .pay-actions button:nth-child(3),body.dark .pay-actions button:nth-child(3){order:4!important;flex-basis:auto!important}
+
+/* v43: bug mode gelap dari cek live 30 Des 17:22-17:26.
+   Penyebab utama: aturan struktural hero terang (transparan, dekorasi mati,
+   sheet/sum tanpa margin negatif) hanya berlaku body:not(.dark), jadi di gelap
+   hero oranye lama (padding bawah 108px + lingkaran dekorasi) tetap hidup dan
+   menimpa Ringkasan/kartu Dashboard serta bocor jadi pita di Komplain. */
+body.dark .dh2-hero{background:transparent!important;border:0!important;box-shadow:none!important;padding:0!important;overflow:visible!important}
+body.dark .dh2-hero>.o1,body.dark .dh2-hero>.o2,body.dark .dh2-hero>.o3,body.dark .dh2-hero>.ln{display:none!important}
+body.dark .dh2-sheet{margin-top:0!important;position:relative!important;z-index:auto!important}
+body.dark .dh2-sum{margin-top:0!important;position:relative!important;z-index:auto!important}
+body.dark .dh2-filt{position:relative!important;z-index:2!important}
+body.dark .kom-btn{box-shadow:0 12px 24px -12px rgba(248,87,10,.8)!important}
+/* ikon + Catat Lembur: lingkaran oranye + ikon oranye = hilang di gelap */
+body.dark .ot2-add span{background:rgba(248,87,10,.16)!important;color:#F8570A!important;display:grid!important;place-items:center!important;flex:none!important}
+body.dark .ot2-add span svg{color:#F8570A!important;stroke:#F8570A!important;display:block!important}
+/* pemilih bulan gelap: lingkaran gelap ikon oranye, bukan putih mencolok */
+body.dark .cal-nav button,body.dark .sl2-sel button{background:#222636!important;color:#FB923C!important;border:1px solid #2C3042!important;box-shadow:0 4px 12px rgba(0,0,0,.35)!important}
+/* nav bawah: pill aktif melebar mengikuti label panjang */
+@media(max-width:899px){
+#nav button{flex:1 1 0!important}
+#nav button.on{flex:1.55 1 0!important;padding-left:7px!important;padding-right:7px!important}
+#nav button span{overflow:visible!important;text-overflow:clip!important}
+}
+/* formulir: footer tidak menimpa isi, tombol satu baris sejajar */
+.float-actions{align-items:stretch!important}
+.float-actions button{display:inline-flex!important;align-items:center!important;justify-content:center!important;gap:7px!important;white-space:nowrap!important;min-height:48px!important;height:48px!important;line-height:1!important;padding-top:0!important;padding-bottom:0!important}
+.float-actions button svg{flex:none!important;width:17px!important;height:17px!important;display:block!important}
+@media(max-width:760px){
+.float-actions{position:sticky!important;bottom:0!important;z-index:3!important;display:grid!important;grid-auto-flow:column!important;grid-auto-columns:minmax(0,1fr)!important;gap:8px!important;background:var(--surface)!important;box-shadow:0 -10px 22px rgba(10,15,30,.14)!important}
+.float-actions button{width:100%!important;min-width:0!important;flex:none!important;font-size:13px!important;padding-left:6px!important;padding-right:6px!important}
+.float-body{padding-bottom:6px!important}
+}
+body.dark .float-actions{background:#1A1D29!important;border-top-color:#2C3042!important}
+body.dark .float-summary{background:#141724!important;border-color:#2C3042!important}
+body.dark .float-summary strong{color:#FB923C!important}
+body.dark input[type=file]{color-scheme:dark;background:#141724!important;color:#A7AEC2!important;border:1px solid #2C3042!important}
+body.dark input[type=file]::file-selector-button{background:#2A1B10!important;color:#FB923C!important;border:1px solid #4A3220!important;border-radius:9px!important;padding:7px 11px!important;margin-right:10px!important;font-weight:700!important;cursor:pointer!important}
 </style></head><body><script>(function(){function box(m){try{var d=document.getElementById('otdiag');if(!d){d=document.createElement('div');d.id='otdiag';d.style.cssText='position:fixed;left:0;right:0;top:0;z-index:99999;background:#b91c1c;color:#fff;padding:10px 14px;font:13px/1.4 monospace;white-space:pre-wrap';(document.body||document.documentElement).appendChild(d)}d.textContent+=m+'\n'}catch(x){}}window.__otbox=box;window.addEventListener('error',function(e){box('ERROR[10d]: '+e.message+(e.lineno?' [baris '+e.lineno+':'+e.colno+']':'')+(e.filename?' '+String(e.filename).slice(-40):''))});window.addEventListener('unhandledrejection',function(e){box('REJECT: '+(e.reason&&e.reason.message||e.reason))})})()</script>
 
 <div id="login"><div class="lg-hero"><i class="lg-b b1"></i><i class="lg-b b2"></i><i class="lg-b b3"></i><i class="lg-dots"></i>
