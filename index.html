@@ -978,6 +978,15 @@ body:not(.dark) .profile-stat b{color:#F8570A!important;font-size:22px}
 body:not(.dark) .profile-stat small{color:#6b7691!important;font-size:12px}
 .hd23,.dh2-card-or{max-width:100%}
 @media(max-width:430px){.hd23{padding-left:16px;padding-right:16px}}
+
+/* v24: header full-bleed nempel tepi atas/kiri/kanan seperti pratinjau (keluhan Yub 30 Des 2026) */
+.hd23{border:0}
+body:not(.dark) .dh2-hero{padding:0!important}
+.dh2 .hd23,.sl2 .hd23{margin:0 0 16px}
+body:not(.dark) .dh2-card-or{margin:0 16px}
+body:not(.dark) .kom-btn{width:calc(100% - 32px);margin:0 16px}
+.ot2{padding-top:0}
+.ot2 .hd23{margin:0 -16px 16px}
 </style></head><body><script>(function(){function box(m){try{var d=document.getElementById('otdiag');if(!d){d=document.createElement('div');d.id='otdiag';d.style.cssText='position:fixed;left:0;right:0;top:0;z-index:99999;background:#b91c1c;color:#fff;padding:10px 14px;font:13px/1.4 monospace;white-space:pre-wrap';(document.body||document.documentElement).appendChild(d)}d.textContent+=m+'\n'}catch(x){}}window.__otbox=box;window.addEventListener('error',function(e){box('ERROR[10d]: '+e.message+(e.lineno?' [baris '+e.lineno+':'+e.colno+']':'')+(e.filename?' '+String(e.filename).slice(-40):''))});window.addEventListener('unhandledrejection',function(e){box('REJECT: '+(e.reason&&e.reason.message||e.reason))})})()</script>
 
 <div id="login"><div class="lg-hero"><i class="lg-b b1"></i><i class="lg-b b2"></i><i class="lg-b b3"></i><i class="lg-dots"></i>
