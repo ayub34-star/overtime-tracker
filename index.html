@@ -1704,6 +1704,33 @@ body:not(.dark) .logout-wide,body.dark .logout-wide{margin-left:-11px!important;
 .ot2-rec .tw{border:0!important;outline:0!important;box-shadow:none!important;background:transparent!important;border-radius:0!important;overflow:visible!important}
 body:not(.dark) .ot2-rec .tw,body.dark .ot2-rec .tw{border:0!important;outline:0!important;box-shadow:none!important;background:transparent!important}
 .ot2-rec .ot2t{border:0!important;outline:0!important;box-shadow:none!important;border-collapse:collapse!important}
+
+/* v40: lebar kanan-kiri semua menu sama persis (coretan Yub 30 Des 16:44).
+   Kartu oranye di dalam hero full-bleed tepinya 5px dari layar, tetapi konten di bawah
+   hero ada di dalam #main (padding 16px) dan aturan lama margin:..11px!important dengan
+   selektor body:not(.dark)/body.dark lebih spesifik daripada kompensasi -11px v35-v38,
+   jadi konten bawah tetap 27px dari tepi. Blok ini memakai selektor sama spesifiknya
+   dan ditaruh paling akhir: margin -11px = tepi 5px, sejajar kartu oranye. */
+@media(max-width:899px){
+body:not(.dark) .sl2-sel,body.dark .sl2-sel,
+body:not(.dark) #slipOut,body.dark #slipOut,
+body:not(.dark) .pay-actions,body.dark .pay-actions,
+body:not(.dark) .slip-hist,body.dark .slip-hist,
+body:not(.dark) .kom-chips,body.dark .kom-chips,
+body:not(.dark) .kom-hist,body.dark .kom-hist,
+body:not(.dark) .claim-summary,body.dark .claim-summary,
+body:not(.dark) .kp-stats,body.dark .kp-stats,
+body:not(.dark) .profile-exec,body.dark .profile-exec,
+body:not(.dark) .setting-section-title,body.dark .setting-section-title,
+body:not(.dark) .user-menu,body.dark .user-menu{margin-left:-11px!important;margin-right:-11px!important;width:auto!important;max-width:none!important;box-sizing:border-box!important}
+body:not(.dark) .card:has(.kmi),body.dark .card:has(.kmi){margin-left:-11px!important;margin-right:-11px!important;padding-left:0!important;padding-right:0!important;width:auto!important;max-width:none!important;box-sizing:border-box!important}
+body:not(.dark) .logout-wide,body.dark .logout-wide{margin-left:-11px!important;margin-right:-11px!important;width:calc(100% + 22px)!important;max-width:none!important;box-sizing:border-box!important}
+/* penegasan tepi 5px kartu oranye + konten Dashboard/Overtime agar kelima menu identik */
+body:not(.dark) .dh2-card-or,body.dark .dh2-card-or{margin-left:5px!important;margin-right:5px!important}
+body:not(.dark) .dh2-sheet,body.dark .dh2-sheet{padding-left:5px!important;padding-right:5px!important}
+body:not(.dark) .kom-btn,body.dark .kom-btn{width:calc(100% - 10px)!important;margin-left:5px!important;margin-right:5px!important}
+body:not(.dark) .ot2-grid,body.dark .ot2-grid{padding-left:5px!important;padding-right:5px!important}
+}
 </style></head><body><script>(function(){function box(m){try{var d=document.getElementById('otdiag');if(!d){d=document.createElement('div');d.id='otdiag';d.style.cssText='position:fixed;left:0;right:0;top:0;z-index:99999;background:#b91c1c;color:#fff;padding:10px 14px;font:13px/1.4 monospace;white-space:pre-wrap';(document.body||document.documentElement).appendChild(d)}d.textContent+=m+'\n'}catch(x){}}window.__otbox=box;window.addEventListener('error',function(e){box('ERROR[10d]: '+e.message+(e.lineno?' [baris '+e.lineno+':'+e.colno+']':'')+(e.filename?' '+String(e.filename).slice(-40):''))});window.addEventListener('unhandledrejection',function(e){box('REJECT: '+(e.reason&&e.reason.message||e.reason))})})()</script>
 
 <div id="login"><div class="lg-hero"><i class="lg-b b1"></i><i class="lg-b b2"></i><i class="lg-b b3"></i><i class="lg-dots"></i>
