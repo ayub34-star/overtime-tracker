@@ -1652,6 +1652,29 @@ body:not(.dark) .ot2-add,body.dark .ot2-add{width:100%!important;max-width:none!
 .ot2-card{padding-left:14px!important;padding-right:14px!important}
 .ot2-sum{padding-left:16px!important;padding-right:16px!important}
 }
+
+/* v37: permintaan Yub 30 Des 15:48 — Riwayat Lembur tanpa garis tipis, semua menu lebih lebar (margin 7px seperti Overtime) */
+/* 1 Riwayat Lembur: garis pemisah antar baris dihilangkan (terang + malam) */
+body:not(.dark) .ot2-rec .ot2t td,body.dark .ot2-rec .ot2t td{border-bottom:0!important}
+@media(max-width:899px){
+/* 2 Semua menu margin samping 7px dari tepi, sama seperti Overtime v36 */
+/* header: inset judul/ikon 12px di semua menu */
+.hd23{padding-left:12px!important;padding-right:12px!important}
+/* Dashboard + Slip Gaji + Komplain: kartu di dalam .dh2 full-bleed, margin 11px -> 7px */
+body:not(.dark) .dh2-card-or,body.dark .dh2-card-or{margin-left:7px!important;margin-right:7px!important}
+body:not(.dark) .dh2-sheet,body.dark .dh2-sheet{padding:0 7px 8px!important}
+body:not(.dark) .kom-btn,body.dark .kom-btn{width:calc(100% - 14px)!important;margin-left:7px!important;margin-right:7px!important}
+/* Slip/Komplain/Pengaturan di luar hero: di dalam #main (padding 16px), kompensasi -5px -> -9px = 7px dari tepi */
+.sl2-sel,#slipOut,.pay-actions,.slip-hist,.kom-chips,.kom-hist,.profile-exec,.setting-section-title,.user-menu{margin-left:-9px!important;margin-right:-9px!important}
+.claim-summary,.kp-stats{margin-left:-9px!important;margin-right:-9px!important}
+body:not(.dark) .card:has(.kmi),body.dark .card:has(.kmi){margin-left:-9px!important;margin-right:-9px!important;padding-left:0!important;padding-right:0!important}
+body:not(.dark) .logout-wide,body.dark .logout-wide{margin-left:-9px!important;margin-right:-9px!important;width:calc(100% + 18px)!important}
+/* isi kartu ikut melebar: padding dalam dikurangi seperti kartu Overtime */
+body:not(.dark) .dh2-card,body.dark .dh2-card{padding-left:14px!important;padding-right:14px!important}
+body:not(.dark) #slipOut .pay-ticket,body.dark #slipOut .pay-ticket{padding-left:14px!important;padding-right:14px!important}
+.kom-hist{padding-left:14px!important;padding-right:14px!important}
+body:not(.dark) .profile-cover,body.dark .profile-cover{padding-left:16px!important;padding-right:16px!important}
+}
 </style></head><body><script>(function(){function box(m){try{var d=document.getElementById('otdiag');if(!d){d=document.createElement('div');d.id='otdiag';d.style.cssText='position:fixed;left:0;right:0;top:0;z-index:99999;background:#b91c1c;color:#fff;padding:10px 14px;font:13px/1.4 monospace;white-space:pre-wrap';(document.body||document.documentElement).appendChild(d)}d.textContent+=m+'\n'}catch(x){}}window.__otbox=box;window.addEventListener('error',function(e){box('ERROR[10d]: '+e.message+(e.lineno?' [baris '+e.lineno+':'+e.colno+']':'')+(e.filename?' '+String(e.filename).slice(-40):''))});window.addEventListener('unhandledrejection',function(e){box('REJECT: '+(e.reason&&e.reason.message||e.reason))})})()</script>
 
 <div id="login"><div class="lg-hero"><i class="lg-b b1"></i><i class="lg-b b2"></i><i class="lg-b b3"></i><i class="lg-dots"></i>

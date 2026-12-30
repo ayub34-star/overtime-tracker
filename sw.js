@@ -1,7 +1,7 @@
-// Service worker v36: HTML selalu ambil dari jaringan dulu (network-first)
+// Service worker v37: HTML selalu ambil dari jaringan dulu (network-first)
 // supaya update tampilan langsung sampai; cache hanya cadangan offline.
 // Data lembur tetap dari server (POST tidak pernah disimpan).
-const V='ot-v37',SHELL=['./','index.html','config.js','manifest.webmanifest','icon-192.png','icon-512.png'];
+const V='ot-v38',SHELL=['./','index.html','config.js','manifest.webmanifest','icon-192.png','icon-512.png'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(V).then(c=>c.addAll(SHELL)).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==V).map(x=>caches.delete(x)))).then(()=>self.clients.claim()))});
 self.addEventListener('fetch',e=>{const r=e.request;if(r.method!=='GET')return;const u=new URL(r.url);
