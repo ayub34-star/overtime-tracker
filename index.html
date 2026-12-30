@@ -927,6 +927,57 @@ body.dark .user-item b{color:#fff}body.dark .user-item small{color:#B8C2DA}
 .profile-main p{color:rgba(255,255,255,.88)!important}
 .profile-stat{background:rgba(16,24,43,.30)!important;border:1px solid rgba(255,255,255,.22)!important}
 .profile-stat span{color:#fff!important}.profile-stat b{color:#fff}.profile-stat small{color:#fff!important;opacity:.9}
+
+/* v23: header persis pratinjau acc Yub 30 Des 2026 — hanya header atas */
+.hd23{position:relative;overflow:hidden;background:linear-gradient(180deg,#fff 0%,#FFF3E8 100%);border:1px solid #FFE3CC;border-radius:0 0 28px 28px;padding:calc(env(safe-area-inset-top,0px) + 18px) 20px 20px;margin:-16px -16px 16px;color:#1b2233}
+.dh2 .hd23,.sl2 .hd23{margin:0 0 16px}
+.hd23>*{position:relative;z-index:2}
+.hd23 .motif{position:absolute;z-index:1;right:-30px;top:-40px;width:190px;height:150px;pointer-events:none}
+.hd23.m-wave .motif{background:radial-gradient(ellipse 150px 60px at 80% 20%,rgba(253,162,58,.35),transparent 70%),radial-gradient(ellipse 170px 70px at 95% 45%,rgba(248,87,10,.18),transparent 70%)}
+.hd23.m-ring .motif{border-radius:50%;border:2px solid rgba(248,87,10,.25);box-shadow:0 0 0 22px rgba(248,87,10,.06),0 0 0 48px rgba(248,87,10,.05);width:150px;height:150px}
+.hd23.m-bars .motif{background:repeating-linear-gradient(90deg,rgba(248,87,10,.22) 0 14px,transparent 14px 28px);-webkit-mask-image:linear-gradient(180deg,transparent,#000);mask-image:linear-gradient(180deg,transparent,#000);width:150px;right:16px;top:10px}
+.hd23.m-dots .motif{background:radial-gradient(circle,rgba(248,87,10,.35) 3px,transparent 4px);background-size:18px 18px;width:130px;height:90px;right:8px;top:8px}
+.hd23-row{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap;min-width:0}
+.hd23 h1{margin:0;font-size:clamp(28px,8vw,36px);font-weight:800;letter-spacing:-.02em;color:#F8570A;line-height:1.1;overflow-wrap:anywhere}
+.hd23 p{margin:4px 0 0;color:#6b7691;font-size:14.5px}
+.hd23 .dpill{display:inline-flex;align-items:center;gap:6px;margin-top:10px;background:#fff;border:1px solid #FFD9BE;color:#1b2233;border-radius:999px;padding:5px 12px;font-size:13px;font-weight:600}
+.hd23 .dpill svg{color:#F8570A;width:15px;height:15px}
+.hd23-ic{display:flex;gap:10px;flex:none}
+.hd23-ic button{position:relative;width:44px;height:44px;border-radius:50%;background:#fff;color:#F8570A;border:1px solid #FFE3CC;display:grid;place-items:center;padding:0;box-shadow:0 4px 12px rgba(248,87,10,.12)}
+.hd23-ic svg{width:21px;height:21px}
+.hd23-ic i{position:absolute;top:8px;right:9px;width:8px;height:8px;border-radius:50%;background:#F8570A;border:2px solid #fff}
+body.hide-nom .dh2-big,body.hide-nom .ot2-sum .big{filter:blur(9px)}
+/* kartu oranye di bawah header (Dashboard/Slip/Komplain) */
+body:not(.dark) .dh2-hero{background:transparent!important;border:0;box-shadow:none;padding:0 16px}
+body:not(.dark) .dh2-hero .o1,body:not(.dark) .dh2-hero .o2,body:not(.dark) .dh2-hero .o3,body:not(.dark) .dh2-hero .ln{display:none}
+body:not(.dark) .dh2-card-or{background:radial-gradient(circle at 92% 0%,rgba(255,255,255,.25),transparent 45%),linear-gradient(150deg,#FA7C1C,#F8570A);border-radius:24px;padding:20px;color:#fff;box-shadow:0 14px 30px -14px rgba(248,87,10,.7);overflow:hidden;position:relative}
+body:not(.dark) .dh2-card-or .dh2-tot{margin-top:0}
+body:not(.dark) .dh2-card-or .dh2-tl>small{color:#fff}
+body:not(.dark) .dh2-card-or .dh2-big{color:#fff}
+body:not(.dark) .dh2-card-or .dh-month .mbtn2{background:rgba(255,255,255,.22)!important;color:#fff!important;border:1px solid rgba(255,255,255,.35)!important}
+body:not(.dark) .dh2-card-or .dh-month .mbtn2 b,body:not(.dark) .dh2-card-or .dh-ico,body:not(.dark) .dh2-card-or .cv{color:#fff!important}
+body:not(.dark) .dh2-act{flex-wrap:wrap}
+body:not(.dark) .dh2-act .a1{background:#fff;color:#F8570A;box-shadow:none;flex:1;justify-content:center}
+body:not(.dark) .dh2-act .a2{background:rgba(255,255,255,.18);color:#fff;border:1.5px solid rgba(255,255,255,.6);box-shadow:none;flex:1;justify-content:center}
+body:not(.dark) .dh2-sheet{margin-top:16px;border-radius:0;padding:0 16px 8px}
+body:not(.dark) .dh2-sum{margin-top:0}
+body:not(.dark) .sl2 .dh2-hero{padding:0 16px}
+body:not(.dark) .kom-btn{width:100%;height:56px;border:0;border-radius:18px;background:linear-gradient(135deg,#FA7C1C,#F8570A);color:#fff;font-size:16px;font-weight:800;display:flex;align-items:center;justify-content:center;gap:10px;box-shadow:0 12px 24px -12px rgba(248,87,10,.8)}
+body:not(.dark) .kom-btn svg{width:20px;height:20px}
+/* Pengaturan: kartu profil putih + statistik putih */
+body:not(.dark) .profile-exec{background:transparent;border-radius:0;overflow:visible}
+body:not(.dark) .profile-cover{background:transparent!important;border:0;box-shadow:none;padding:0}
+body:not(.dark) .profile-cover::before,body:not(.dark) .profile-cover::after{display:none}
+body:not(.dark) .profile-main{background:#fff;border:1px solid #FFE9D6;border-radius:20px;padding:16px;box-shadow:0 8px 20px rgba(248,87,10,.08)}
+body:not(.dark) .profile-main h2{color:#1b2233!important;font-size:17px}
+body:not(.dark) .profile-main p{color:#6b7691!important}
+body:not(.dark) .profile-stats{grid-template-columns:1fr 1fr;gap:12px}
+body:not(.dark) .profile-stat{background:#fff!important;border:1px solid #FFE9D6!important;border-radius:18px;padding:16px;text-align:left}
+body:not(.dark) .profile-stat span{color:#6b7691!important;font-size:12px;text-transform:none;letter-spacing:0}
+body:not(.dark) .profile-stat b{color:#F8570A!important;font-size:22px}
+body:not(.dark) .profile-stat small{color:#6b7691!important;font-size:12px}
+.hd23,.dh2-card-or{max-width:100%}
+@media(max-width:430px){.hd23{padding-left:16px;padding-right:16px}}
 </style></head><body><script>(function(){function box(m){try{var d=document.getElementById('otdiag');if(!d){d=document.createElement('div');d.id='otdiag';d.style.cssText='position:fixed;left:0;right:0;top:0;z-index:99999;background:#b91c1c;color:#fff;padding:10px 14px;font:13px/1.4 monospace;white-space:pre-wrap';(document.body||document.documentElement).appendChild(d)}d.textContent+=m+'\n'}catch(x){}}window.__otbox=box;window.addEventListener('error',function(e){box('ERROR[10d]: '+e.message+(e.lineno?' [baris '+e.lineno+':'+e.colno+']':'')+(e.filename?' '+String(e.filename).slice(-40):''))});window.addEventListener('unhandledrejection',function(e){box('REJECT: '+(e.reason&&e.reason.message||e.reason))})})()</script>
 
 <div id="login"><div class="lg-hero"><i class="lg-b b1"></i><i class="lg-b b2"></i><i class="lg-b b3"></i><i class="lg-dots"></i>
@@ -1148,7 +1199,7 @@ function wrapTables(){document.querySelectorAll('#main table').forEach(t=>{const
 function subItem(k,extra){const m=SUBS[k];return`<button class="user-item" onclick="setSub('${k}')"><span class="ui-icon" style="background:${m[3]};color:${m[4]}">${m[0]}</span><span class="ui-copy"><b>${m[1]}</b><small>${m[2]}</small></span>${extra||''}<span class="chev">›</span></button>`}
 function vUser(){if(ADM_SUBS.indexOf(US)>=0&&!D.admin)US='';if(US==='telegram'&&!(D.me&&D.me.tgOk))US='';if(US&&SUBS[US])return vSub();
  const me=D.me||{username:'',nama:$('#who').textContent||'Pengguna'},dark=document.body.classList.contains('dark'),t=otTot(F.m,F.y),days=new Set(otP(F.m,F.y).map(o=>o.tanggal)).size,nm=me.nama||me.username||'Pengguna',initial=nm.trim().split(/\s+/).map(x=>x[0]).join('').slice(0,2).toUpperCase();
- return`<section class="profile-exec"><div class="profile-cover"><div class="profile-wm">Overtime Tracker</div><div class="profile-main"><div class="profile-photo">${me.foto?`<img src="${esc(me.foto)}" alt="Foto profil">`:esc(initial)}</div><div><h2>${esc(nm)}</h2><p>@${esc(me.username||'')} · ${D.admin?'Administrator':'Pengguna aktif'}</p></div></div><div class="profile-stats"><div class="profile-stat"><span>Lembur bulan ini</span><b>${fj(t.jam)}</b><small>jam</small></div><div class="profile-stat"><span>Hari lembur</span><b>${days}</b><small>hari</small></div></div></div></section>
+ return`${hd23('Pengaturan','Atur preferensi aplikasimu','dots',false)}<section class="profile-exec"><div class="profile-cover"><div class="profile-main"><div class="profile-photo">${me.foto?`<img src="${esc(me.foto)}" alt="Foto profil">`:esc(initial)}</div><div><h2>${esc(nm)}</h2><p>@${esc(me.username||'')} · ${D.admin?'Administrator':'Pengguna aktif'}</p></div></div><div class="profile-stats"><div class="profile-stat"><span>Lembur bulan ini</span><b>${fj(t.jam)}</b><small>jam</small></div><div class="profile-stat"><span>Hari lembur</span><b>${days}</b><small>hari</small></div></div></div></section>
  <div class="setting-section-title">Tampilan aplikasi</div><div class="user-menu"><div class="user-item static"><span class="ui-icon" style="background:#17233D;color:#F8570A">${SV(dark?'<path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/>':'<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2"/>',20)}</span><span class="ui-copy"><b>Tema aplikasi</b><small>Pilih tampilan terang atau gelap</small></span><div class="seg"><button class="${dark?'':'on'}" onclick="setTheme(false)">Terang</button><button class="${dark?'on':''}" onclick="setTheme(true)">Gelap</button></div></div></div>
  <div class="setting-section-title">Pengaturan akun</div><div class="user-menu">${subItem('profile')}${subItem('password')}${subItem('notif')}${subItem('saran')}${D.me&&D.me.tgOk?subItem('telegram'):''}</div>
  ${D.admin?`<div class="setting-section-title">Khusus administrator</div><div class="user-menu">${subItem('users')}${subItem('reset',+D.resets>0?`<span class="bdg">${+D.resets}</span>`:'')}${subItem('login')}${subItem('inbox')}</div>`:''}
@@ -1380,10 +1431,9 @@ function vDash(){const t=otTot(F.m,F.y),sl=slipCalc(F.m,F.y),lst=otP(F.m,F.y),ds
   rec=[...lst].sort((a,b)=>a.tanggal<b.tanggal?1:a.tanggal>b.tanggal?-1:0).slice(0,4),
   av=me.foto?`<img src="${esc(me.foto)}" alt="">`:esc(nm.charAt(0));
  return`<div class="dh2"><section class="dh2-hero"><i class="o1"></i><i class="o2"></i><i class="o3"></i><svg class="ln" viewBox="0 0 400 300" preserveAspectRatio="none" aria-hidden="true"><path d="M-10 150C80 130 200 90 300 -10"/><path d="M120 330C220 220 320 120 420 60"/></svg>
- <div class="dh2-top"><div class="dh2-user"><button class="dh2-av" onclick="go('user')" aria-label="Profil saya">${av}</button><div><small>${greet()}</small><b>${esc(nm)}</b></div></div>
-  ${tools2(dot)}</div>
- <div class="dh2-tot"><div class="dh2-tl"><small>Gaji Bersih</small>${monthSel(P_.cal)}</div><div class="dh2-big">${rp(sl.net)}</div></div>
- <div class="dh2-act"><button class="a1" onclick="goOtNew()">${I2.edt}<span>Catat Lembur</span></button><button class="a2" onclick="go('slip')">${SV(P_.doc,22)}<span>Slip Gaji</span></button></div></section>
+ ${hd23('Dashboard',greet()+' '+esc(nm)+' \uD83D\uDC4B','wave',dot,true,'<span class="dpill">'+SV(P_.cal,15)+new Date().getDate()+' '+BLN[new Date().getMonth()].slice(0,3)+' '+new Date().getFullYear()+'</span>')}
+ <div class="dh2-card-or"><div class="dh2-tot"><div class="dh2-tl"><small>Gaji Bersih</small>${monthSel(P_.cal)}</div><div class="dh2-big">${rp(sl.net)}</div></div>
+ <div class="dh2-act"><button class="a1" onclick="goOtNew()">${I2.edt}<span>Catat Lembur</span></button><button class="a2" onclick="go('slip')">${SV(P_.doc,22)}<span>Slip Gaji</span></button></div></div></section>
  <div class="dh2-sheet"><section class="dh2-sum"><h3>Ringkasan</h3><div class="g">
   <div><span class="i">${I2.cal}</span><div><small>${kerja?'Hari Kerja':'Hari Lembur'}</small><b>${hari} hari</b></div></div>
   <div><span class="i">${I2.wal}</span><div><small>Total Jam Lembur</small><b>${fj(t.jam)} jam</b></div></div>
@@ -1431,7 +1481,7 @@ function vOt(){const dim=new Date(C.y,C.m,0).getDate(),st=new Date(C.y,C.m-1,1).
   rate=t.jam>0?Math.round(t.nom/t.jam):0,me=D.me||{},nm=nm1(),dot=D.ot.some(o=>stOf(o.id)==='Menunggu')||(D.admin&&(+D.pending>0||+D.resets>0)),
   av=me.foto?`<img src="${esc(me.foto)}" alt="">`:`<b>${esc(nm.charAt(0))}</b>`,
   recent=[...D.ot].sort((a,b)=>a.tanggal<b.tanggal?1:-1).slice(0,10),tb=tutupInfo(C.y,C.m);
- return`<div class="ot2"><div class="ot2-head"><div class="ot2-logo" role="img" aria-label="Overtime Tracker"></div>${tools2(dot)}</div>
+ return`<div class="ot2">${hd23('Overtime','Catatan lemburmu','ring',dot)}
  <div class="ot2-grid"><section class="ot2-sum"><div class="top"><span><i></i>TOTAL LEMBUR BULAN INI</span>${wk>0?`<em>${SV('<path d="M3 17l6-6 4 4 8-8M15 7h6v6"/>',13)} +${fj(wk)} jam minggu ini</em>`:''}</div><div class="big">${rp(t.nom)} <span>/ <b>${fj(t.jam)}</b> jam</span></div><div class="ft"><span>Estimasi rate: <b>${rp(rate)}/jam</b></span><span>${hari} Hari Tercatat</span></div></section>
  <button class="ot2-add" onclick="openFloat('otFloat')"><span>${SV(P_.plus,20)}</span>Catat Lembur</button>
  <section class="ot2-card ot2-cal"><div class="ot2-ch"><h3>${SV(P_.cal,22)} Kalender overtime</h3></div><div class="ot2-sel"><select aria-label="Bulan" onchange="C.m=+this.value;render()">${optM(C.m)}</select><select aria-label="Tahun" onchange="C.y=+this.value;render()">${optY(C.y)}</select></div><div class="cal2">${cells}</div></section>
@@ -1464,24 +1514,29 @@ function tbDraw(){const dim=new Date(TB.y,TB.m,0).getDate(),st=new Date(TB.y,TB.
 async function tbSave(){const def=$('#tbDef').checked,sel=tdOf(TB.tm,S.tutup,TB.y,TB.m);if(def)S.tutup=sel;S.tm=TB.tm;closeFloat('tbFloat');render();try{await run('saveSet',setOut());toast('Tanggal tutup buku berhasil disimpan.')}catch(e){toast('Data gagal disimpan. Coba lagi.',true);await load()}}
 // ===== alat bersama: tanggal + mode, Slip Gaji v2 =====
 function LT(){return !document.body.classList.contains('dark')}
+
+function hdIcons(dot,eye){const mo='<path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/>',su='<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>',
+ ey='<path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>',
+ bl='<path d="M18 8a6 6 0 1 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.7 21a2 2 0 0 1-3.4 0"/>';
+ return `<div class="hd23-ic">${eye?`<button onclick="document.body.classList.toggle('hide-nom')" aria-label="Sembunyikan atau tampilkan nominal">${SV(ey,21)}</button><button onclick="go('user');setSub('notif')" aria-label="Notifikasi">${SV(bl,21)}${dot?'<i></i>':''}</button>`:`<button onclick="toggleDark()" aria-label="Ganti tema terang atau gelap">${SV(LT()?mo:su,20)}${dot?'<i></i>':''}</button>`}</div>`}
+function hd23(title,sub,motif,dot,eye,extra){return `<div class="hd23 m-${motif}"><i class="motif"></i><div class="hd23-row"><div><h1>${title}</h1><p>${sub}</p>${extra||''}</div>${hdIcons(dot,eye)}</div></div>`}
 function tools2(dot){const n=new Date(),tg=n.getDate()+' '+BLN[n.getMonth()].slice(0,3)+' '+n.getFullYear(),
  mo='<path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/>',su='<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>';
  return`<div class="tl2"><span class="dchip">${SV(P_.cal,16)}<b>${tg}</b></span><button onclick="toggleDark()" aria-label="Ganti tema terang atau gelap">${SV(LT()?mo:su,20)}</button></div>`}
 const _vSlip=vSlip;
 vSlip=function(){let h=_vSlip();const c=slipCalc(F.m,F.y),me=D.me||{},dot=D.ot.some(o=>stOf(o.id)==='Menunggu')||(D.admin&&(+D.pending>0||+D.resets>0));
  const hero=`<div class="dh2 sl2"><section class="dh2-hero"><i class="o1"></i><i class="o2"></i><i class="o3"></i><svg class="ln" viewBox="0 0 400 300" preserveAspectRatio="none" aria-hidden="true"><path d="M-10 150C80 130 200 90 300 -10"/><path d="M120 330C220 220 320 120 420 60"/></svg>
- <div class="dh2-top"><div class="ot2-logo blk" role="img" aria-label="Overtime Tracker"></div>${tools2(dot)}</div>
- <div class="dh2-tot"><div class="dh2-tl"><small>PENDAPATAN BERSIH</small></div><div class="dh2-big">${rp(c.net)} <span>/ Bulan ini</span></div></div>
- <div class="dh2-act"><button class="a1" onclick="go('kom');setTimeout(()=>openFloat('komFloat'),0)">${SV('<path d="M10.3 3.9L1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0zM12 9v4M12 17h.01"/>',20)}<span>Komplain Gaji</span></button><button class="a2" onclick="openFloat('slipFloat')">${SV('<path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3M1 14h6M9 8h6M17 16h6"/>',20)}<span>Atur Slip Gaji</span></button></div></section></div>`;
+ ${hd23('Slip Gaji','Rincian gajimu','bars',dot)}
+ <div class="dh2-card-or"><div class="dh2-tot"><div class="dh2-tl"><small>Gaji Bersih</small></div><div class="dh2-big">${rp(c.net)} <span>/ Bulan ini</span></div></div>
+ <div class="dh2-act"><button class="a1" onclick="go('kom');setTimeout(()=>openFloat('komFloat'),0)">${SV('<path d="M10.3 3.9L1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0zM12 9v4M12 17h.01"/>',20)}<span>Komplain Gaji</span></button><button class="a2" onclick="openFloat('slipFloat')">${SV('<path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3M1 14h6M9 8h6M17 16h6"/>',20)}<span>Atur Slip Gaji</span></button></div></div></section></div>`;
  const head=`<div class="sl2-head"><h2>Rincian Penghasilan</h2><span>Periode Aktif</span></div><div class="sl2-sel"><select aria-label="Bulan" onchange="F.m=+this.value;render()">${optM(F.m)}</select><select aria-label="Tahun" onchange="F.y=+this.value;render()">${optY(F.y)}</select></div>`;
  h=h.replace(/<section class="page-intro">[\s\S]*?<\/section>/,hero).replace(/<div class="section-head">[\s\S]*?(?=<div id="slipOut">)/,head);return h};
 // ===== Komplain Gaji v2 =====
 const _vKom=vKom;
 vKom=function(){let h=_vKom();const t=otTot(F.m,F.y),claims=D.kom||[],dot=false;
  const hero=`<div class="dh2 sl2"><section class="dh2-hero"><i class="o1"></i><i class="o2"></i><i class="o3"></i><svg class="ln" viewBox="0 0 400 300" preserveAspectRatio="none" aria-hidden="true"><path d="M-10 150C80 130 200 90 300 -10"/><path d="M120 330C220 220 320 120 420 60"/></svg>
- <div class="dh2-top"><div class="ot2-logo blk" role="img" aria-label="Overtime Tracker"></div>${tools2(dot)}</div>
- <div class="dh2-tot"><div class="dh2-big kt">Pusat Komplain Gaji</div></div>
- <div class="dh2-act"><button class="a2" onclick="openFloat('komFloat');setTimeout(komPrev,0)">${SV(P_.plus,20)}<span>Buat Komplain Baru</span></button></div></section></div>`;
+ ${hd23('Komplain','Sampaikan keluhan gajimu','wave',dot)}
+ <button class="kom-btn" onclick="openFloat('komFloat');setTimeout(komPrev,0)">${SV(P_.plus,20)}<span>Buat Komplain Baru</span></button></section></div>`;
  const stats=`<div class="kp-stats"><div class="kp-stat"><span>Lembur Tercatat</span><b>${fj(t.jam)} <em>jam</em></b></div><div class="kp-stat"><span>Nominal Lembur</span><b>${rp(t.nom)}</b></div></div>`;
  return h.replace(/<section class="page-intro">[\s\S]*?<\/section>/,hero).replace(/<div class="claim-summary">[\s\S]*?<\/b><\/div><\/div>(?=\s*<div class="card">)/,stats)};
 // ===== Slip PDF/JPG sama dengan kartu slip =====
