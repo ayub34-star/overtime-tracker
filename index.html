@@ -1831,6 +1831,63 @@ body.dark .float-summary{background:#141724!important;border-color:#2C3042!impor
 body.dark .float-summary strong{color:#FB923C!important}
 body.dark input[type=file]{color-scheme:dark;background:#141724!important;color:#A7AEC2!important;border:1px solid #2C3042!important}
 body.dark input[type=file]::file-selector-button{background:#2A1B10!important;color:#FB923C!important;border:1px solid #4A3220!important;border-radius:9px!important;padding:7px 11px!important;margin-right:10px!important;font-weight:700!important;cursor:pointer!important}
+
+/* v44: tinggi kartu mode gelap = terang (coretan Yub 30 Des 17:47) + statistik profil sama.
+   Patokan ukuran tema terang. Semua selektor digabung body:not(.dark)/body.dark
+   supaya padding, min-height, dan jarak ikon-label-angka identik di kedua tema,
+   tidak lagi bergantung aturan lama yang hanya ada di satu tema. */
+/* Ringkasan Dashboard */
+body:not(.dark) .dh2-sum .g,body.dark .dh2-sum .g{gap:12px!important}
+body:not(.dark) .dh2-sum .g>div,body.dark .dh2-sum .g>div{padding:14px!important;min-height:100px!important;display:block!important}
+body:not(.dark) .dh2-sum .i,body.dark .dh2-sum .i{display:block!important;height:22px!important;margin:0 0 8px!important;line-height:0!important}
+body:not(.dark) .dh2-sum .i svg,body.dark .dh2-sum .i svg{width:22px!important;height:22px!important;display:block!important}
+body:not(.dark) .dh2-sum small,body.dark .dh2-sum small{display:block!important;font-size:12.5px!important;line-height:1.35!important;margin:0!important}
+body:not(.dark) .dh2-sum b,body.dark .dh2-sum b{display:block!important;font-size:17px!important;line-height:1.3!important;margin-top:2px!important}
+body:not(.dark) .dh2-sum em,body.dark .dh2-sum em{display:none!important}
+/* kartu oranye Dashboard/Overtime/Slip Gaji */
+body:not(.dark) .dh2-card-or,body.dark .dh2-card-or,body:not(.dark) .ot2-sum,body.dark .ot2-sum{padding:18px 16px!important}
+body:not(.dark) .dh2-card-or .dh2-tot,body.dark .dh2-card-or .dh2-tot{margin-top:0!important}
+body:not(.dark) .dh2-big,body.dark .dh2-big{font-size:32px!important;line-height:1.15!important;margin-top:4px!important}
+body:not(.dark) .dh2-tl>small,body.dark .dh2-tl>small{font-size:13px!important;line-height:1.35!important}
+body:not(.dark) .dh2-sub,body.dark .dh2-sub{font-size:13px!important;line-height:1.35!important;margin-top:2px!important}
+body:not(.dark) .dh2-act,body.dark .dh2-act{margin-top:14px!important;gap:10px!important}
+body:not(.dark) .dh2-act button,body.dark .dh2-act button{height:44px!important;min-height:44px!important;font-size:13px!important;line-height:1!important;padding:0 5px!important;gap:4px!important}
+body:not(.dark) .ot2-sum .big,body.dark .ot2-sum .big{font-size:32px!important;line-height:1.15!important;margin:4px 0 2px!important}
+body:not(.dark) .sl2 .dh2-hero,body.dark .sl2 .dh2-hero{padding:0 16px!important}
+/* kartu isi semua menu */
+body:not(.dark) .dh2-card,body.dark .dh2-card,body:not(.dark) .ot2-card,body.dark .ot2-card{padding:16px 14px!important;margin-top:12px!important}
+body:not(.dark) .kom-hist,body.dark .kom-hist{padding:16px 14px!important}
+body:not(.dark) #slipOut .pay-ticket,body.dark #slipOut .pay-ticket{padding:18px 14px 16px!important}
+body:not(.dark) .claim-stat,body.dark .claim-stat{padding:12px 10px!important;min-height:62px!important}
+body:not(.dark) .claim-stat span,body.dark .claim-stat span{font-size:9.5px!important;line-height:1.25!important;margin:0!important}
+body:not(.dark) .claim-stat b,body.dark .claim-stat b{font-size:clamp(13px,4vw,18px)!important;line-height:1.25!important;margin-top:6px!important}
+body:not(.dark) .kp-stat,body.dark .kp-stat{padding:16px!important;min-height:86px!important}
+body:not(.dark) .kp-stat span,body.dark .kp-stat span{font-size:12px!important;line-height:1.3!important;margin:0!important}
+body:not(.dark) .kp-stat b,body.dark .kp-stat b{font-size:22px!important;line-height:1.25!important;margin-top:8px!important}
+body:not(.dark) .kom-btn,body.dark .kom-btn{height:56px!important;min-height:56px!important;gap:10px!important;font-size:16px!important;line-height:1!important}
+body:not(.dark) .kom-btn svg,body.dark .kom-btn svg{width:20px!important;height:20px!important;flex:none!important}
+body:not(.dark) .slip-hist .row,body.dark .slip-hist .row{padding:13px 14px!important;gap:12px!important;min-height:68px!important}
+body:not(.dark) .slip-hist .ic,body.dark .slip-hist .ic{width:42px!important;height:42px!important;flex:none!important}
+body:not(.dark) .slip-hist .row b,body.dark .slip-hist .row b{font-size:14.5px!important;line-height:1.3!important;margin:0!important}
+body:not(.dark) .slip-hist .row small,body.dark .slip-hist .row small{font-size:12px!important;line-height:1.3!important;margin-top:2px!important}
+body:not(.dark) .slip-hist .amt,body.dark .slip-hist .amt{font-size:14.5px!important;line-height:1.3!important}
+body:not(.dark) .ot2-rec .ot2t td,body.dark .ot2-rec .ot2t td{padding:13px 2px!important;font-size:13.5px!important;line-height:1.35!important}
+body:not(.dark) .user-item,body.dark .user-item{padding:13px 16px!important;gap:12px!important;min-height:70px!important}
+body:not(.dark) .user-item .ui-icon,body.dark .user-item .ui-icon,body:not(.dark) .user-item .ui-ic,body.dark .user-item .ui-ic{width:44px!important;height:44px!important;flex:none!important}
+body:not(.dark) .user-item b,body.dark .user-item b{font-size:15px!important;line-height:1.3!important;margin-bottom:2px!important}
+body:not(.dark) .user-item small,body.dark .user-item small{font-size:12.5px!important;line-height:1.35!important;margin:0!important}
+/* profil Pengaturan: teks, ukuran, posisi, warna statistik sama terang/gelap */
+body:not(.dark) .profile-cover,body.dark .profile-cover{padding:20px 16px!important}
+body:not(.dark) .profile-main h2,body.dark .profile-main h2{font-size:18px!important;line-height:1.25!important;margin:0!important;color:#fff!important}
+body:not(.dark) .profile-main p,body.dark .profile-main p{font-size:13.5px!important;line-height:1.35!important;margin:2px 0 0!important;color:rgba(255,255,255,.9)!important}
+body:not(.dark) .profile-stats,body.dark .profile-stats{margin-top:18px!important;padding-top:16px!important;gap:0!important}
+body:not(.dark) .profile-stat,body.dark .profile-stat{padding:2px 10px!important;text-align:center!important;color:#fff!important}
+body:not(.dark) .profile-stat .sic,body.dark .profile-stat .sic{display:flex!important;justify-content:center!important;height:24px!important;margin:0 auto 7px!important;color:#fff!important}
+body:not(.dark) .profile-stat .sic svg,body.dark .profile-stat .sic svg{width:24px!important;height:24px!important;color:#fff!important;stroke:#fff!important;display:block!important}
+body:not(.dark) .profile-stat span:not(.sic),body.dark .profile-stat span:not(.sic){display:block!important;text-align:center!important;font-size:12.5px!important;font-weight:700!important;line-height:1.3!important;letter-spacing:0!important;text-transform:none!important;color:rgba(255,255,255,.92)!important;margin:0!important}
+body:not(.dark) .profile-stat br,body.dark .profile-stat br{display:none!important}
+body:not(.dark) .profile-stat b,body.dark .profile-stat b{display:block!important;text-align:center!important;font-size:20px!important;font-weight:800!important;line-height:1.25!important;margin:16px 0 0!important;color:#fff!important}
+body:not(.dark) .profile-stat small,body.dark .profile-stat small{font-size:12px!important;line-height:1.3!important;color:rgba(255,255,255,.92)!important}
 </style></head><body><script>(function(){function box(m){try{var d=document.getElementById('otdiag');if(!d){d=document.createElement('div');d.id='otdiag';d.style.cssText='position:fixed;left:0;right:0;top:0;z-index:99999;background:#b91c1c;color:#fff;padding:10px 14px;font:13px/1.4 monospace;white-space:pre-wrap';(document.body||document.documentElement).appendChild(d)}d.textContent+=m+'\n'}catch(x){}}window.__otbox=box;window.addEventListener('error',function(e){box('ERROR[10d]: '+e.message+(e.lineno?' [baris '+e.lineno+':'+e.colno+']':'')+(e.filename?' '+String(e.filename).slice(-40):''))});window.addEventListener('unhandledrejection',function(e){box('REJECT: '+(e.reason&&e.reason.message||e.reason))})})()</script>
 
 <div id="login"><div class="lg-hero"><i class="lg-b b1"></i><i class="lg-b b2"></i><i class="lg-b b3"></i><i class="lg-dots"></i>
