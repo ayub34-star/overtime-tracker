@@ -1168,6 +1168,34 @@ body:not(.dark) .app-foot{text-align:center;color:#8a93a8;font-size:12px;margin:
 #nav button.on{background:linear-gradient(135deg,#FB8B24,#F8570A)!important;color:#fff!important}
 #main{padding-bottom:118px!important}
 }
+/* v28: sempurnakan v27 dari cek live 30 Des 2026 — pil nav aktif, motif tegas, tombol 1 baris, perincian slip putih */
+/* motif header lebih tegas seperti pratinjau, tetap transparan di belakang ikon */
+.hd23 .motif{z-index:1!important}
+.hd23-ic,.hd23-row{position:relative;z-index:3}
+.hd23.m-wave .motif{background:repeating-radial-gradient(ellipse 200px 95px at 108% -12%,transparent 0 13px,rgba(248,87,10,.38) 13px 15px,transparent 15px 29px),radial-gradient(ellipse 180px 95px at 96% -2%,rgba(253,162,58,.55),rgba(253,162,58,.12) 62%,transparent 75%)!important;width:230px!important;height:175px!important;right:-14px!important;top:-10px!important}
+.hd23.m-ring .motif{border:2px solid rgba(248,87,10,.45)!important;box-shadow:0 0 0 24px rgba(248,87,10,.09),0 0 0 52px rgba(248,87,10,.07),inset 0 0 0 24px rgba(248,87,10,.08)!important}
+.hd23.m-bars .motif{background:repeating-linear-gradient(90deg,rgba(248,87,10,.40) 0 13px,transparent 13px 26px)!important}
+.hd23.m-dots .motif{background:radial-gradient(circle,rgba(248,87,10,.55) 2.8px,transparent 3.6px)!important;background-size:17px 17px!important}
+/* tombol kartu Dashboard satu baris, berbagi lebar rata */
+body:not(.dark) .dh2-act{flex-wrap:nowrap!important}
+body:not(.dark) .dh2-act button{flex:1 1 0!important;min-width:0!important;white-space:nowrap!important;justify-content:center!important;padding:0 8px!important;font-size:14px!important;gap:6px!important}
+body:not(.dark) .dh2-act button span{white-space:nowrap!important;overflow:hidden;text-overflow:ellipsis}
+body:not(.dark) .dh2-act button svg{flex:none;width:19px;height:19px}
+@media(max-width:380px){body:not(.dark) .dh2-act button{font-size:13px!important;padding:0 5px!important;gap:4px!important}}
+/* Slip Gaji layar: kartu Perincian putih, dokumen navy resmi hanya untuk PDF */
+body:not(.dark) #slipOut .pay-head,body:not(.dark) #slipOut .pay-overtime,body:not(.dark) #slipOut .pay-stack,body:not(.dark) #slipOut .pay-seal,body:not(.dark) #slipOut .ticket-notch{display:none!important}
+body:not(.dark) #slipOut .pay-shell{padding-top:0!important;margin:0 auto!important;width:100%!important}
+body:not(.dark) #slipOut .pay-ticket{background:#fff!important;color:#1b2233!important;border:0!important;border-radius:18px!important;box-shadow:0 6px 16px rgba(180,83,9,.07)!important;padding:16px!important}
+body:not(.dark) #slipOut .pay-section{padding:0!important;background:transparent!important}
+/* nav bawah: aktif pil oranye ikon+label putih, nonaktif abu, label tampil */
+@media(max-width:899px){
+#nav .sbh,#nav .sbp,#nav .sbt{display:none!important}
+#nav button{flex:1 1 0!important;flex-direction:column!important;height:auto!important;padding:8px 2px!important;border-radius:999px!important;background:transparent!important;color:#9AA3B8!important;box-shadow:none!important;justify-content:center!important;align-items:center!important;gap:3px!important;min-width:0!important}
+#nav button span{display:block!important;font-size:10.5px!important;font-weight:600;color:inherit!important;white-space:nowrap}
+#nav button svg{width:21px!important;height:21px!important;color:inherit!important}
+#nav button.on,#nav button.on:hover{background:linear-gradient(135deg,#FB8B24,#F8570A)!important;color:#fff!important;border-radius:999px!important;box-shadow:0 8px 18px rgba(248,87,10,.45)!important}
+#nav button.on span,#nav button.on svg{color:#fff!important}
+}
 </style></head><body><script>(function(){function box(m){try{var d=document.getElementById('otdiag');if(!d){d=document.createElement('div');d.id='otdiag';d.style.cssText='position:fixed;left:0;right:0;top:0;z-index:99999;background:#b91c1c;color:#fff;padding:10px 14px;font:13px/1.4 monospace;white-space:pre-wrap';(document.body||document.documentElement).appendChild(d)}d.textContent+=m+'\n'}catch(x){}}window.__otbox=box;window.addEventListener('error',function(e){box('ERROR[10d]: '+e.message+(e.lineno?' [baris '+e.lineno+':'+e.colno+']':'')+(e.filename?' '+String(e.filename).slice(-40):''))});window.addEventListener('unhandledrejection',function(e){box('REJECT: '+(e.reason&&e.reason.message||e.reason))})})()</script>
 
 <div id="login"><div class="lg-hero"><i class="lg-b b1"></i><i class="lg-b b2"></i><i class="lg-b b3"></i><i class="lg-dots"></i>
