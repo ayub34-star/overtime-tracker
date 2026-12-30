@@ -1375,6 +1375,43 @@ body.dark #slipOut .pay-section{padding:0!important;background:transparent!impor
 #nav button.on span,#nav button.on svg{color:#fff!important}
 }
 
+
+/* v30: coretan Yub 30 Des 2026 — filter bulan pindah, header menyambung kartu, kartu lebih lebar */
+.dh2-filt{display:flex;align-items:center;justify-content:space-between;margin:14px 2px 10px}
+.dh2-filt>span{font-size:15.5px;font-weight:800}
+body:not(.dark) .dh2-filt>span{color:#1b2233}
+body.dark .dh2-filt>span{color:#F2F4FA}
+.dh2-filt .dh-month{display:block!important}
+.dh2-filt .mbtn2{display:flex!important;align-items:center;gap:7px;border-radius:999px!important;padding:7px 13px!important;min-height:36px;cursor:pointer}
+.dh2-filt .mbtn2 b{font-size:13.5px!important;white-space:nowrap}
+.dh2-filt .dh-ico{display:inline-grid!important;place-items:center;width:auto!important;height:auto!important;background:transparent!important;box-shadow:none!important}
+.dh2-filt .dh-ico svg{width:16px;height:16px}
+body:not(.dark) .dh2-filt .mbtn2{background:#fff!important;color:#C2410C!important;border:1px solid #FFD9BE!important;box-shadow:0 4px 12px rgba(180,83,9,.08)!important}
+body:not(.dark) .dh2-filt .mbtn2 b,body:not(.dark) .dh2-filt .dh-ico,body:not(.dark) .dh2-filt .cv{color:#C2410C!important}
+body.dark .dh2-filt .mbtn2{background:#1A1D29!important;color:#FB923C!important;border:1px solid #2A2F42!important;box-shadow:0 4px 12px rgba(0,0,0,.35)!important}
+body.dark .dh2-filt .mbtn2 b,body.dark .dh2-filt .dh-ico,body.dark .dh2-filt .cv{color:#FB923C!important}
+@media(max-width:899px){
+/* header menyambung ke kartu: tanpa jarak/batas pemisah, kartu overlap halus ke header */
+.hd23{margin-bottom:0!important;border-radius:0!important;padding-bottom:42px!important}
+#main>.dh2>.dh2-hero>.hd23{margin-bottom:0!important;border-radius:0!important}
+.dh2 .hd23,.sl2 .hd23,.ot2 .hd23,#main>.hd23{margin-bottom:0!important}
+body:not(.dark) .dh2-card-or,body.dark .dh2-card-or{margin:-24px 11px 0!important;position:relative;z-index:5}
+.ot2-grid{padding:0 11px!important}
+.ot2-sum{margin-top:-24px!important;position:relative;z-index:5}
+body:not(.dark) .kom-btn,body.dark .kom-btn{width:calc(100% - 22px)!important;margin:-24px 11px 0!important;position:relative;z-index:5}
+body:not(.dark) .profile-exec,body.dark .profile-exec{margin:-24px 11px 0!important;position:relative;z-index:5}
+/* kartu lebih lebar: celah kanan-kiri 16px -> 11px */
+body:not(.dark) .dh2-sheet,body.dark .dh2-sheet{padding:0 11px 8px!important}
+body:not(.dark) .sl2-sel,body.dark .sl2-sel{margin:12px 11px 10px!important}
+body:not(.dark) #slipOut,body.dark #slipOut{margin:0 11px!important}
+body:not(.dark) .pay-actions,body.dark .pay-actions{margin:12px 11px 0!important}
+body:not(.dark) .slip-hist,body.dark .slip-hist{margin:18px 11px 0!important}
+body:not(.dark) .kom-chips,body.dark .kom-chips{margin:14px 11px 4px!important}
+body:not(.dark) .card:has(.kmi),body.dark .card:has(.kmi){padding:0 11px!important}
+body:not(.dark) .setting-section-title,body.dark .setting-section-title{margin:18px 11px 8px!important}
+body:not(.dark) .user-menu,body.dark .user-menu{margin:0 11px!important}
+body:not(.dark) .logout-wide,body.dark .logout-wide{margin:16px 11px!important;width:calc(100% - 22px)!important}
+}
 </style></head><body><script>(function(){function box(m){try{var d=document.getElementById('otdiag');if(!d){d=document.createElement('div');d.id='otdiag';d.style.cssText='position:fixed;left:0;right:0;top:0;z-index:99999;background:#b91c1c;color:#fff;padding:10px 14px;font:13px/1.4 monospace;white-space:pre-wrap';(document.body||document.documentElement).appendChild(d)}d.textContent+=m+'\n'}catch(x){}}window.__otbox=box;window.addEventListener('error',function(e){box('ERROR[10d]: '+e.message+(e.lineno?' [baris '+e.lineno+':'+e.colno+']':'')+(e.filename?' '+String(e.filename).slice(-40):''))});window.addEventListener('unhandledrejection',function(e){box('REJECT: '+(e.reason&&e.reason.message||e.reason))})})()</script>
 
 <div id="login"><div class="lg-hero"><i class="lg-b b1"></i><i class="lg-b b2"></i><i class="lg-b b3"></i><i class="lg-dots"></i>
@@ -1829,10 +1866,10 @@ function vDash(){const t=otTot(F.m,F.y),sl=slipCalc(F.m,F.y),lst=otP(F.m,F.y),ds
   rec=[...lst].sort((a,b)=>a.tanggal<b.tanggal?1:a.tanggal>b.tanggal?-1:0).slice(0,4),
   av=me.foto?`<img src="${esc(me.foto)}" alt="">`:esc(nm.charAt(0));
  return`<div class="dh2"><section class="dh2-hero"><i class="o1"></i><i class="o2"></i><i class="o3"></i><svg class="ln" viewBox="0 0 400 300" preserveAspectRatio="none" aria-hidden="true"><path d="M-10 150C80 130 200 90 300 -10"/><path d="M120 330C220 220 320 120 420 60"/></svg>
- ${hd23('Dashboard',greet()+' '+esc(nm)+' \uD83D\uDC4B','wave',dot,true,'<span class="dpill">'+SV(P_.cal,15)+new Date().getDate()+' '+BLN[new Date().getMonth()].slice(0,3)+' '+new Date().getFullYear()+' ▾</span>')}
- <div class="dh2-card-or"><div class="dh2-tot"><div class="dh2-tl"><small>👁 Gaji Bersih ${pl}</small>${monthSel(P_.cal)}</div><div class="dh2-big">${rp(sl.net)}</div><div class="dh2-sub">Gaji pokok + lembur</div></div>
+ ${hd23('Dashboard',greet()+' '+esc(nm)+' \uD83D\uDC4B','wave',dot,true,'')}
+ <div class="dh2-card-or"><div class="dh2-tot"><div class="dh2-tl"><small>Gaji Bersih ${pl}</small></div><div class="dh2-big">${rp(sl.net)}</div><div class="dh2-sub">Gaji pokok + lembur</div></div>
  <div class="dh2-act"><button class="a1" onclick="goOtNew()">${I2.edt}<span>Catat Lembur</span></button><button class="a2" onclick="go('slip')">${SV(P_.doc,22)}<span>Slip Gaji</span></button></div></div></section>
- <div class="dh2-sheet"><section class="dh2-sum"><h3>Ringkasan</h3><div class="g">
+ <div class="dh2-sheet"><div class="dh2-filt"><span>Ringkasan</span>${monthSel(P_.cal)}</div><section class="dh2-sum"><h3>Ringkasan</h3><div class="g">
   <div><span class="i">${I2.cal}</span><div><small>${kerja?'Hari Kerja':'Hari Lembur'}</small><b>${hari} hari</b></div></div>
   <div><span class="i">${I2.wal}</span><div><small>Total Jam Lembur</small><b>${fj(t.jam)} jam</b></div></div>
   <div><span class="i">${I2.clk}</span><div><small>Total Gaji Lembur</small><b>${rp(t.nom)}</b></div></div>
