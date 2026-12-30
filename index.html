@@ -1604,6 +1604,43 @@ body.dark .slip-hist .amt{color:#F2F4FA!important}
 .slip-hist .chev{flex:none!important;font-size:18px!important;line-height:1!important}
 body:not(.dark) .slip-hist .chev{color:#8a93a8!important}
 body.dark .slip-hist .chev{color:#8B93A7!important}
+
+/* v35: coretan Yub 30 Des 15:29 — profil bersih, Riwayat Lembur tanpa kotak dalam kotak, info Komplain tengah, margin semua menu sama seperti Dashboard (11px dari tepi) */
+/* 1 Profil Pengaturan: statistik menyatu tanpa panel kotak, pemisah garis tipis, ikon+label+angka putih */
+.profile-stats{margin-top:18px!important;padding-top:16px!important;border-top:1px solid rgba(255,255,255,.35)!important;gap:0!important}
+body:not(.dark) .profile-stat,body.dark .profile-stat{background:transparent!important;border:0!important;border-radius:0!important;padding:2px 16px 2px 2px!important;color:#fff!important}
+body:not(.dark) .profile-stat:nth-child(2),body.dark .profile-stat:nth-child(2){border-left:1px solid rgba(255,255,255,.35)!important;padding-left:18px!important}
+.profile-stat .sic{width:auto!important;height:auto!important;background:transparent!important;border-radius:0!important;display:block!important;margin-bottom:7px!important;color:#fff!important}
+.profile-stat .sic svg{width:24px!important;height:24px!important;color:#fff!important;stroke:#fff!important}
+body:not(.dark) .profile-stat span,body.dark .profile-stat span{color:rgba(255,255,255,.92)!important;font-size:12.5px!important}
+body:not(.dark) .profile-stat b,body.dark .profile-stat b{color:#fff!important;font-size:20px!important;font-weight:800!important}
+/* 2 Riwayat Lembur seperti Riwayat Slip: judul di luar, satu kartu baris pemisah, tanpa wadah berborder di dalam */
+body:not(.dark) .ot2-rec,body.dark .ot2-rec{background:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important;padding:0!important;margin-top:20px!important}
+.ot2-rec .ot2-ch{display:flex!important;align-items:center!important;justify-content:space-between!important;margin:0 2px 10px!important}
+.ot2-rec .ot2-ch h3{font-size:16px!important;font-weight:800!important;margin:0!important}
+body:not(.dark) .ot2-rec .ot2-ch h3{color:#1b2233!important}
+body.dark .ot2-rec .ot2-ch h3{color:#F2F4FA!important}
+.ot2-rec .ot2-tw{margin:0!important;border-radius:18px!important;padding:4px 14px!important;overflow:hidden!important}
+body:not(.dark) .ot2-rec .ot2-tw{background:#fff!important;box-shadow:0 6px 16px rgba(180,83,9,.07)!important}
+body.dark .ot2-rec .ot2-tw{background:#1A1D29!important;box-shadow:0 6px 16px rgba(0,0,0,.35)!important}
+.ot2-rec .ot2t{border:0!important;background:transparent!important;box-shadow:none!important}
+.ot2-rec .ot2t td:first-child{padding-left:2px!important}
+.ot2-rec .ot2t td:last-child{padding-right:2px!important}
+.ot2-rec .ot2t tr:last-child td{border-bottom:0!important}
+/* 3 Komplain: tiga kartu info rata tengah */
+.claim-stat{text-align:center!important}
+.claim-stat span,.claim-stat b{text-align:center!important}
+/* 4 Margin semua menu sama seperti Dashboard: konten 11px dari tepi layar.
+   Dashboard di dalam .dh2 (margin -16 menembus padding #main 16px) + sheet 11px = 11px.
+   Menu lain kontennya di dalam #main (padding 16px) + margin 11px = 27px, jadi dikompensasi -5px. */
+@media(max-width:899px){
+.ot2{margin-left:-16px!important;margin-right:-16px!important}
+.ot2 .hd23{margin-left:0!important;margin-right:0!important}
+.sl2-sel,#slipOut,.pay-actions,.slip-hist,.kom-chips,.kom-hist,.profile-exec,.setting-section-title,.user-menu{margin-left:-5px!important;margin-right:-5px!important}
+.claim-summary{margin-left:-5px!important;margin-right:-5px!important}
+body:not(.dark) .card:has(.kmi),body.dark .card:has(.kmi){margin-left:-5px!important;margin-right:-5px!important;padding-left:0!important;padding-right:0!important}
+body:not(.dark) .logout-wide,body.dark .logout-wide{margin-left:-5px!important;margin-right:-5px!important;width:calc(100% + 10px)!important}
+}
 </style></head><body><script>(function(){function box(m){try{var d=document.getElementById('otdiag');if(!d){d=document.createElement('div');d.id='otdiag';d.style.cssText='position:fixed;left:0;right:0;top:0;z-index:99999;background:#b91c1c;color:#fff;padding:10px 14px;font:13px/1.4 monospace;white-space:pre-wrap';(document.body||document.documentElement).appendChild(d)}d.textContent+=m+'\n'}catch(x){}}window.__otbox=box;window.addEventListener('error',function(e){box('ERROR[10d]: '+e.message+(e.lineno?' [baris '+e.lineno+':'+e.colno+']':'')+(e.filename?' '+String(e.filename).slice(-40):''))});window.addEventListener('unhandledrejection',function(e){box('REJECT: '+(e.reason&&e.reason.message||e.reason))})})()</script>
 
 <div id="login"><div class="lg-hero"><i class="lg-b b1"></i><i class="lg-b b2"></i><i class="lg-b b3"></i><i class="lg-dots"></i>
